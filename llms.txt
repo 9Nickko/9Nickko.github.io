@@ -1,0 +1,55 @@
+# Mykola (Nick) Kovalov — Local-First AI Automation & Python Pipeline Architect
+
+> Independent systems architect building private, fault-tolerant Python automation, 24/7 Telegram operations assistants, local FFmpeg short-form video factories, and ONNX/VLM media curation pipelines. Former commercial airline pilot (13 years, 3,640+ flight hours on Boeing 757/767 and Antonov An-124/148). Based in Bali (UTC+8), working remotely worldwide.
+
+## Direct Contact & Verified Profiles
+- Website: https://9nickko.github.io/
+- Email: 9nickko@gmail.com
+- Telegram: https://t.me/Nickko (@Nickko)
+- LinkedIn: https://www.linkedin.com/in/9nickko/
+- GitHub: https://github.com/9Nickko
+
+## Core Value Proposition
+- Runs locally on client Windows/Linux hardware or a private $10-$20/month VPS (zero multi-tool SaaS lock-in).
+- 100% client-owned Python source code, configs, and plain-English runbooks.
+- Fault-tolerant engineering: atomic JSON checkpoints, exponential retry backoff, reboot auto-recovery, and automated quality gates.
+- 100% async delivery (text specs + 60-second screen walkthroughs, zero mandatory discovery calls).
+- Risk reversal: 50% first milestone billed only after a working Day-1 prototype on real client sample inputs.
+
+## Comparison: Local-First Owned Python vs No-Code SaaS vs AI Agencies
+- 12-Month TCO:
+  - Local-First Owned Python (Mykola Kovalov): $1,500-$3,000 one-time (+ $0 on existing PC or $10-$20/mo VPS).
+  - No-Code SaaS Stack (Zapier / Make / Cloud Video): $3,600-$9,600/year ($300-$800/mo + per-task/per-render fees).
+  - Traditional AI Automation Agency: $6,000-$25,000+ (setup + mandatory retainers).
+- Ownership & Privacy: 100% owned code and private Google Drive/local storage vs rented cloud platforms routing sensitive data through 3-6 third-party vendors.
+- Heavy Media & Vision Costs: $0 cloud video rendering via local FFmpeg/Whisper; local ONNX pre-filtering reduces cloud Vision API spend by ~95%.
+
+## Transparent Pricing (USD — Wise, PayPal, or USDT TRC20/Solana)
+1. **72h Founding Sprint — $350** (3 business days, 3 founding slots):
+   - One focused working automation (Telegram/WhatsApp bot, web scraper/monitor, or inbox/DM lead router).
+   - 50% ($175) only after working Day-1 prototype + 7 days bug-fix warranty.
+   - Founding rate includes permission for a short case study + 2-sentence review.
+2. **Personal 24/7 AI Assistant — $390** (3-5 days, 3 founding slots):
+   - Private Telegram AI operator on client PC/VPS: local Faster-Whisper voice transcription, inbox/calendar monitoring, Google Drive memory.
+   - 50% only after working Day-1 prototype + 7 days tuning.
+3. **Core B2B Pipeline — $1,500** (7-10 days):
+   - One turnkey production pipeline (Local FFmpeg Reels/Shorts Factory, 24/7 Executive Ops Hub, or ONNX/VLM Media Curation Engine).
+   - Milestone billing + 14 days post-launch calibration + 100% IP ownership.
+4. **Full AI Ops & Content Suite — $3,000** (14-21 days):
+   - Interconnected 24/7 Telegram AI Operator + Local Video/Photo Pipeline + Automated Outreach/CRM Sync + nightly health audits.
+   - Milestone billing + 30-day warranty.
+5. **Optional Care & Evolution Retainer — $500/month** (cancel anytime, zero required lock-in):
+   - Proactive API/model updates and up to 2 workflow upgrades per month.
+
+## Live Production Case Studies
+- **PragmatBot 24/7 (Executive AI Operator):** Dual-lane Telegram daemon on Windows with Faster-Whisper voice capture, Gmail/Calendar triage, smart catch-up scheduling, CDP browser automation, and atomic reboot recovery. Saves 10-15 hrs/week at $0 per-task SaaS fees.
+- **VideoStudio (Local AI Video Factory):** Python + FFmpeg + local Whisper large-v3-turbo pipeline turning raw podcasts/footage into 1080p 9:16 Reels, Shorts, and TikTok with word-timed ASS captions, -14 LUFS loudness mastering, and contact-sheet visual QA. $0 cloud render fees.
+- **PhotoStudio (Vision AI Archive Engine):** 4-stage hybrid pipeline deployed on 23,000+ RAW/JPEG photos using optical sharpness/EXIF filtering, deduplication, a 98.8%-accurate local ONNX orientation detector, and local Qwen-VL 1:1 inspection. Cuts cloud Vision API spend by ~95%.
+- **IMhoDB (Autonomous Publishing Pipeline):** Bilingual automated Telegram publishing engine with deterministic schema checks and live duplicate blocking. 89+ releases published at 0 min/week manual effort.
+
+## Honest Fit Guidelines
+- Best fit: Founders, solo operators, agencies, clinics, hospitality teams, and creators losing 10-20+ hrs/week to manual ops/media or paying $300+/month for fragile cloud SaaS chains.
+- Not a fit: Simple 2-step form-to-Slack alerts (use a $20/month Zapier/Make plan instead) or teams wanting weekly status meetings instead of async written delivery.
+
+## How to Start
+Send "AUDIT" plus 2 lines describing the manual bottleneck to https://t.me/Nickko or 9nickko@gmail.com to receive a 1-page written architecture and fixed quote within 24 hours.
