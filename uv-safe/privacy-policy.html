@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — UV Safe: UV Index &amp; Vitamin D Tracker</title>
+  <style>
+    :root {
+      --bg: #f6f9fc;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #526071;
+      --accent: #1565c0;
+      --border: #e3eaf2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 6px 24px rgba(16, 42, 67, 0.05);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: #0d1b2a;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      color: #0d1b2a;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h3 {
+      margin-top: 18px;
+      font-size: 1rem;
+      color: #1c2430;
+    }
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      background: #f0f6fc;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 24px;
+    }
+    .meta strong { color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #eef3f8;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    .disclaimer {
+      background: #fff8e1;
+      border-left: 4px solid #f9a825;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 14px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — UV Safe</h1>
+    <div class="meta">
+      <div><strong>App:</strong> UV Safe: UV Index &amp; Vitamin D Tracker</div>
+      <div><strong>Package ID:</strong> <code>com.uvsafe.tracker</code></div>
+      <div><strong>Developer:</strong> Nick Blacksmith</div>
+      <div><strong>Effective Date:</strong> December 21, 2026</div>
+      <div><strong>Contact:</strong> <a href="mailto:9nickko@gmail.com">9nickko@gmail.com</a></div>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      UV Safe is an Android application for tracking real-time UV index, estimating daily Vitamin D
+      synthesis windows, monitoring safe shade and direct sun exposure limits, and setting 2-hour SPF sunscreen
+      reapplication timers.
+    </p>
+    <p>
+      We do <strong>not</strong> require user accounts, do <strong>not</strong> operate a developer backend server,
+      and do <strong>not</strong> sell your personal data. The free version includes 2 trial sun timer sessions and
+      displays a bottom banner ad via <strong>Google AdMob</strong>. Upgrading to <strong>UV Safe Pro</strong>
+      (annual subscription or one-time lifetime unlock via <strong>Google Play Billing</strong>) unlocks unlimited
+      timers and disables all ads.
+    </p>
+
+    <h2>2. Data Accessed &amp; How It Is Used</h2>
+
+    <h3>2.1 Location Data (Approximate / Precise)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Used exclusively while the app is open to fetch local UV index, cloud cover, temperature, sunrise/sunset times, and 3-day UV outlook.</li>
+      <li><strong>Processing:</strong> Your device sends rounded latitude and longitude (4 decimal places) directly to the public <a href="https://api.met.no/" target="_blank" rel="noopener">MET Norway Locationforecast API</a> (Norwegian Meteorological Institute, CC BY 4.0) and uses Android's built-in Geocoder to resolve your city label. Sunrise and sunset are computed locally on-device.</li>
+      <li><strong>No Remote Storage:</strong> UV Safe has no developer backend server and does not log, store, or track your location history. Only your most recent city label and forecast are cached locally on your device for offline viewing.</li>
+    </ul>
+
+    <h3>2.2 On-Device Preferences &amp; Timers</h3>
+    <ul>
+      <li>Selected Fitzpatrick skin type, clothing exposure percentage, applied SPF level, active timer timestamps, free timer usage counter, offline forecast cache, and local Pro entitlement flag are stored on your device using Android <code>SharedPreferences</code>.</li>
+      <li>You can erase all stored data at any time by clearing app storage in Android Settings or uninstalling the app. Any previous <strong>UV Safe Pro</strong> subscription or lifetime purchase can be restored via Google Play.</li>
+    </ul>
+
+    <h3>2.3 Notifications &amp; Alarms</h3>
+    <ul>
+      <li><code>POST_NOTIFICATIONS</code> and <code>SCHEDULE_EXACT_ALARM</code> are used solely to show active countdowns and notify you when your Vitamin D goal, safe sun limit, or SPF reapplication timer completes.</li>
+    </ul>
+
+    <h3>2.4 Advertising &amp; Consent (Free Version Only)</h3>
+    <ul>
+      <li>The free version displays an anchored adaptive banner ad at the bottom of the screen served by <strong>Google AdMob</strong> (Google Mobile Ads SDK).</li>
+      <li>Google AdMob may process device and ad signals (including Android Advertising ID, IP address, diagnostics, and ad interaction metrics) to serve, measure, and protect ads from fraud.</li>
+      <li>Where required (such as in the EEA, UK, and applicable US states), UV Safe presents a consent prompt via <strong>Google User Messaging Platform (UMP)</strong> before requesting ads. You can adjust preferences via <strong>FAQ &rarr; Ad Privacy Settings</strong> (where applicable) or <strong>Android Settings &rarr; Google &rarr; Ads</strong>.</li>
+      <li>Upgrading to <strong>UV Safe Pro</strong> disables all ad requests and hides the banner.</li>
+    </ul>
+
+    <h3>2.5 In-App Purchases &amp; Subscriptions (Google Play Billing)</h3>
+    <ul>
+      <li>Optional <strong>UV Safe Pro</strong> upgrades &mdash; Annual Subscription (<code>uv_safe_pro_yearly</code>) and Lifetime One-Time Purchase (<code>uv_safe_pro_lifetime</code>) &mdash; are processed exclusively by <strong>Google Play Billing</strong>.</li>
+      <li>UV Safe never accesses, sees, or stores your payment card or Google Play billing credentials. Subscriptions can be managed or canceled anytime in <strong>Google Play &rarr; Payments &amp; subscriptions</strong>.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <ul>
+      <li><strong>MET Norway (Norwegian Meteorological Institute)</strong> (<code>https://api.met.no</code>) &mdash; public UV and weather forecast API under <a href="https://api.met.no/doc/License" target="_blank" rel="noopener">CC BY 4.0</a>. See <a href="https://api.met.no/doc/TermsOfService" target="_blank" rel="noopener">MET Norway Terms of Service</a>.</li>
+      <li><strong>Google AdMob &amp; Google UMP SDK</strong> &mdash; bottom banner ads and consent management for free users. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google Uses Information from Apps</a>.</li>
+      <li><strong>Google Play Billing</strong> &mdash; processes and restores optional UV Safe Pro subscriptions and lifetime upgrades.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because UV Safe does not maintain user accounts or remote developer servers, all app preferences reside on your
+      device. Clear app data via <strong>Settings &rarr; Apps &rarr; UV Safe &rarr; Storage &rarr; Clear data</strong>
+      or uninstall the app to remove locally stored data immediately. You can also reset or delete your Android
+      Advertising ID in <strong>Android Settings &rarr; Google &rarr; Ads</strong>.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>UV Safe is a general-audience sun safety utility and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>6. Medical &amp; Health Disclaimer</h2>
+    <div class="disclaimer">
+      UV Safe provides educational estimates of UV exposure, Minimal Erythemal Dose (MED), Vitamin D synthesis,
+      and SPF reapplication timing based on public UV forecasts and general photobiology models. It is
+      <strong>not</strong> a medical device and does not provide medical advice or guaranteed sunburn prevention.
+      Always follow dermatologist advice and sunscreen manufacturer directions.
+    </div>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>
+      Updates to this Privacy Policy will be published on this page with a revised effective date.
+      For questions or support, email <a href="mailto:9nickko@gmail.com">9nickko@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 UV Safe &middot; Nick Blacksmith
+    </footer>
+  </main>
+</body>
+</html>
