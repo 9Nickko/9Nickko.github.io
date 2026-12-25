@@ -1,1 +1,954 @@
-<!-- init -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evidence-Based Supplement Protocols (14 Health + 4 Men's Vitality) · Nick Kovalov</title>
+  <meta name="description" content="My personal evidence-based supplement protocol filtered through multi-agent PubMed audits and manual iHerb Supplement Facts label checks. 14 health + 4 men's vitality tools with 1-click iHerb carts (code DOD2698).">
+  <link rel="canonical" href="https://9nickko.github.io/supplements/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Evidence-Based Supplement Protocols · Audited by Multi-Agent AI &amp; Manual Label Checks">
+  <meta property="og:description" content="14 health supplements + 4 men's vitality tools. Zero hidden magnesium oxide, zero citric acid in zinc lozenges, verified TG Omega-3 &amp; K2 MK-7. One-click iHerb carts (DOD2698).">
+  <meta property="og:url" content="https://9nickko.github.io/supplements/">
+  <meta property="og:image" content="https://9nickko.github.io/supplements/stack-real.jpg">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #151b23;
+      --surface-2: #1c2430;
+      --border: #2a3444;
+      --text: #edf2f7;
+      --muted: #98a6b8;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --green: #34d399;
+      --green-soft: rgba(52, 211, 153, 0.12);
+      --blue: #38bdf8;
+      --blue-soft: rgba(56, 189, 248, 0.12);
+      --warn-bg: rgba(245, 158, 11, 0.10);
+      --warn-border: #d97706;
+      --danger-bg: rgba(239, 68, 68, 0.12);
+      --danger-border: #ef4444;
+      --max: 1060px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.56;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(13, 17, 23, 0.94);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.01em;
+      font-size: 15px;
+    }
+    .brand span { color: var(--green); }
+    .brand:hover { text-decoration: none; }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      font-size: 13.5px;
+      flex-wrap: wrap;
+    }
+    .nav-links a { color: var(--muted); font-weight: 600; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+    header.hero {
+      padding: 46px 0 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--green);
+      background: var(--green-soft);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(27px, 4.1vw, 40px);
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+    }
+
+    .lead {
+      margin: 0 0 22px;
+      font-size: 16.5px;
+      color: #cbd5e1;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 11px 17px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .btn:hover { text-decoration: none; border-color: var(--green); }
+
+    .btn-primary {
+      background: var(--green);
+      color: #06281e;
+      border-color: var(--green);
+    }
+    .btn-primary:hover { background: #4ade80; border-color: #4ade80; }
+
+    .code-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 10px 14px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    .code-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 800;
+      font-size: 13.5px;
+      letter-spacing: 0.06em;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--green);
+      color: #06281e;
+    }
+
+    .hero-photo {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+    .hero-photo figcaption {
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    section {
+      padding: 42px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(21px, 3vw, 28px);
+      letter-spacing: -0.02em;
+    }
+
+    .sec-sub {
+      margin: 0 0 22px;
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    /* CARTS */
+    .cart-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+    }
+
+    .cart-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cart-card.featured {
+      border-color: var(--green);
+      background: linear-gradient(180deg, #162326 0%, #151b23 100%);
+    }
+
+    .cart-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .cart-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--green);
+    }
+
+    .cart-price {
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .cart-card h3 {
+      margin: 0 0 6px;
+      font-size: 17.5px;
+      line-height: 1.25;
+    }
+
+    .cart-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .cart-btn {
+      display: block;
+      text-align: center;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13.5px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .cart-btn:hover {
+      text-decoration: none;
+      border-color: var(--green);
+      color: var(--green);
+    }
+    .cart-card.featured .cart-btn {
+      background: var(--green);
+      border-color: var(--green);
+      color: #06281e;
+    }
+    .cart-card.featured .cart-btn:hover {
+      background: #4ade80;
+    }
+
+    /* TABLES */
+    h3.group-title {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    h3.group-title span {
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: var(--surface);
+      margin-bottom: 18px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      font-size: 14px;
+    }
+
+    th, td {
+      padding: 12px 13px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    thead th {
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: rgba(255, 255, 255, 0.02); }
+
+    .supp-name {
+      font-weight: 700;
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .chip {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+
+    .metric {
+      display: block;
+      color: var(--blue);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .timing {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .warn, .danger {
+      display: block;
+      margin-top: 7px;
+      padding: 6px 9px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+    .warn {
+      background: var(--warn-bg);
+      border-left: 3px solid var(--warn-border);
+      color: #fde68a;
+    }
+    .danger {
+      background: var(--danger-bg);
+      border-left: 3px solid var(--danger-border);
+      color: #fecaca;
+    }
+
+    .box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--blue);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-top: 14px;
+    }
+    .box h3 { margin: 0 0 10px; font-size: 16.5px; }
+    .box ul { margin: 0; padding-left: 19px; color: #cbd5e1; }
+    .box li { margin-bottom: 9px; }
+    .box li:last-child { margin-bottom: 0; }
+
+    /* METHOD & TRAPS */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--blue);
+      border-radius: 10px;
+      padding: 15px;
+    }
+    .step-card.s2 { border-top-color: var(--accent); }
+    .step-card.s3 { border-top-color: var(--green); }
+    .step-card.s4 { border-top-color: #a78bfa; }
+
+    .step-num {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+    .step-card h3 { margin: 0 0 6px; font-size: 15.5px; }
+    .step-card p { margin: 0; font-size: 13.5px; color: #cbd5e1; }
+
+    .trap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .trap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid #ef4444;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .trap-card.t2 { border-left-color: #f59e0b; }
+    .trap-card.t3 { border-left-color: #34d399; }
+    .trap-card.t4 { border-left-color: #38bdf8; }
+    .trap-card h4 { margin: 0 0 6px; font-size: 15px; color: var(--text); }
+    .trap-card p { margin: 0; font-size: 13.5px; color: #cbd5e1; }
+    .trap-card strong { color: var(--green); }
+
+    .note-box {
+      margin-top: 16px;
+      padding: 13px 16px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+    }
+
+    .footer-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .disclaimer {
+      margin-top: 18px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+<nav aria-label="Primary navigation">
+  <div class="wrap nav-inner">
+    <a class="brand" href="https://9nickko.github.io/">Nick Kovalov <span>/ Supplements</span></a>
+    <div class="nav-links">
+      <a href="#carts">1-Click Carts</a>
+      <a href="#health">Health (14)</a>
+      <a href="#mens">Men's Vitality (4)</a>
+      <a href="#method">AI + Label Audit</a>
+      <a href="#skus">Backup SKUs</a>
+      <a href="https://9nickko.github.io/">AI Automation →</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill">Audited Dec 2026 &middot; PubMed + Manual Supplement Facts</div>
+      <h1>14 Health Supplements &amp; 4 Men's Vitality Tools That Survived Multi-Agent Fact-Checking</h1>
+      <p class="lead">
+        It started with one question: do my daily multivitamins actually work, or am I funding nice labels?
+        I spent months pitting AI models against each other on PubMed meta-analyses, then checked every iHerb Supplement Facts label by hand to remove hidden fillers.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#carts">Open 1-Click iHerb Carts</a>
+        <a class="btn" href="#health">Health Table (14)</a>
+        <a class="btn" href="#mens">Men's Vitality (4)</a>
+      </div>
+      <div class="code-banner">
+        <span>iHerb Rewards code pre-applied in all carts:</span>
+        <span class="code-pill">DOD2698</span>
+        <span>10% off new accounts &middot; 5% off repeat orders</span>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="stack-real.jpg" alt="Nick's actual desk with daily supplements: Creatine Monohydrate, L-Citrulline, Magnesium Bisglycinate, Black Maca, Pycnogenol, Collagen, CoQ10, Zinc, Vitamin C" loading="eager">
+      <figcaption>My actual desk stack (not a sponsored flat-lay). Every SKU below was verified manually by Supplement Facts.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="carts">
+    <h2>One-Click iHerb Share Carts (Code <code>DOD2698</code> Built In)</h2>
+    <p class="sec-sub">
+      Every bottle in these carts was checked manually on the back label: zero buffered magnesium oxide, zero citric acid in zinc lozenges, zero BioPerine in maca, pure MK-7 K2, and triglyceride-form Omega-3. Click a cart to load all items at once — you can edit quantities before checkout.
+    </p>
+
+    <div class="cart-grid">
+      <article class="cart-card featured">
+        <div>
+          <div class="cart-top">
+            <span class="cart-tag">🟢 Core Daily Foundation</span>
+            <span class="cart-price">~$107</span>
+          </div>
+          <h3>Daily Base Stack (5 Items)</h3>
+          <p class="cart-desc">Pure Creatine Monohydrate, Albion™ Magnesium Bisglycinate, Omega-3 TG (1000 mg EPA+DHA), Vitamin D3 2000 IU + K2 MK-7, Psyllium Husk Powder.</p>
+        </div>
+        <a class="cart-btn" href="https://www.iherb.com/tr/cb?pcodes=CGN-01059qty1_NOW-01289qty1_SRE-09113qty1_CAR-10620qty1_NOW-05975qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Core Cart on iHerb →</a>
+      </article>
+
+      <article class="cart-card">
+        <div>
+          <div class="cart-top">
+            <span class="cart-tag">🟢+🟡 Full Health Stack</span>
+            <span class="cart-price">~$196</span>
+          </div>
+          <h3>Base + Sport &amp; Focus (9 Items)</h3>
+          <p class="cart-desc">All 5 Core Base items plus Marine CollagenUP (with Vitamin C), Pure L-Citrulline Powder, L-Theanine 200 mg, and Pure L-Tyrosine Powder.</p>
+        </div>
+        <a class="cart-btn" href="https://www.iherb.com/tr/cb?pcodes=CGN-01059qty1_NOW-01289qty1_SRE-09113qty1_CAR-10620qty1_NOW-05975qty1_CGN-01032qty1_DRB-00437qty1_NCS-67937qty1_NOW-00265qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Full Stack on iHerb →</a>
+      </article>
+
+      <article class="cart-card">
+        <div>
+          <div class="cart-top">
+            <span class="cart-tag">🔵 Targeted &amp; 50+ Kit</span>
+            <span class="cart-price">~$59</span>
+          </div>
+          <h3>Cold Kit, Jet Lag &amp; 50+ (5 Items)</h3>
+          <p class="cart-desc">Zinc Acetate Lozenges (0 citric acid), NAC 600 mg, Low-Dose Melatonin 0.5 mg, Kaneka Ubiquinol CoQ10 100 mg, Methylcobalamin B12 500 mcg.</p>
+        </div>
+        <a class="cart-btn" href="https://www.iherb.com/tr/cb?pcodes=LEX-19610qty1_LEX-15436qty1_SWV-11648qty1_NOW-03142qty1_LEX-36110qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Targeted Kit on iHerb →</a>
+      </article>
+
+      <article class="cart-card">
+        <div>
+          <div class="cart-top">
+            <span class="cart-tag">🔥 Men's Vitality · Main</span>
+            <span class="cart-price">~$117</span>
+          </div>
+          <h3>Men's Vitality Core (4 Items)</h3>
+          <p class="cart-desc">Original French Pycnogenol® 100 mg (2-mo course), Pure L-Citrulline Powder, Black Maca 20:1 Extract (no BioPerine), L-Theanine 200 mg.</p>
+        </div>
+        <a class="cart-btn" href="https://www.iherb.com/tr/cb?pcodes=LEX-16376qty1_DRB-00437qty1_TNQ-71600qty1_NCS-67937qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Men's Cart on iHerb →</a>
+      </article>
+
+      <article class="cart-card">
+        <div>
+          <div class="cart-top">
+            <span class="cart-tag">💡 Men's Vitality · Budget</span>
+            <span class="cart-price">~$73</span>
+          </div>
+          <h3>Men's Budget Swap (4 Items)</h3>
+          <p class="cart-desc">Oligopin® French Pine Bark instead of trademarked Pycnogenol®, Pure L-Citrulline, Organic Gelatinized Maca Powder, L-Theanine 200 mg.</p>
+        </div>
+        <a class="cart-btn" href="https://www.iherb.com/tr/cb?pcodes=CGN-01195qty1_DRB-00437qty1_ZNT-02005qty1_NCS-67937qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Budget Cart on iHerb →</a>
+      </article>
+    </div>
+
+    <div class="note-box">
+      <strong>Shipping &amp; Transparency:</strong> Prices reflect US/Global iHerb USD checkout (Dec 2026) and update dynamically on iHerb. Direct iHerb delivery works across the US, Europe, UK, Canada, Ukraine, and most global regions (currently paused for Indonesia). Affiliate disclosure: using code <strong>DOD2698</strong> gives you 5–10% off and supports this independent research at zero extra cost to you.
+    </div>
+  </section>
+
+  <section id="health">
+    <h2>Protocol 1 · Daily &amp; Situational Health (14 Supplements)</h2>
+    <p class="sec-sub">
+      Split cleanly into what earns a daily spot, what only makes sense around workouts or heavy focus days, and what belongs strictly in the medicine cabinet or after age 50.
+    </p>
+
+    <h3 class="group-title">🟢 Core Daily Foundation <span>(everyday stack with strong human RCT backing)</span></h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Supplement</th>
+            <th style="width: 36%;">What It Actually Does</th>
+            <th style="width: 42%;">Dosage, Timing &amp; Safety Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="supp-name">💪 Creatine</span><span class="chip">Creatine Monohydrate</span></td>
+            <td><span class="metric">+10–15% gym strength &amp; +5–10% mental clarity under fatigue.</span>Cellular ATP fuel for muscle and brain; preserves lean mass with age.</td>
+            <td><strong>5 g/day</strong> (10 g single dose after sleep deprivation) <span class="timing">· anytime with a glass of water</span><span class="warn">🧪 Ask for <strong>Cystatin C</strong> on kidney panels — creatine falsely elevates blood creatinine.</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">😴 Magnesium</span><span class="chip">Magnesium Bisglycinate</span></td>
+            <td><span class="metric">−15–20% nervous tension &amp; cramps, ~10–15% deeper sleep.</span>Calms daytime stress and speeds up overnight recovery.</td>
+            <td><strong>250 mg</strong> elemental magnesium <span class="timing">· evening, 60 min before bed</span><span class="warn">🔎 Back label must NOT list Magnesium Oxide ("buffered").</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🫀 Omega-3</span><span class="chip">Omega-3 Fish Oil (TG)</span></td>
+            <td><span class="metric">−15–25% low-grade inflammation; heart, vascular &amp; joint support.</span>Covers low fatty-fish intake.</td>
+            <td><strong>1,000–2,000 mg</strong> combined EPA+DHA <span class="timing">· with your highest-fat meal</span><span class="warn">⚠️ Stop <strong>7 days</strong> before surgery or tooth extractions.</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🛡️ Vitamin D3 + K2</span><span class="chip">D3 + K2 (MK-7)</span></td>
+            <td><span class="metric">−15–20% seasonal upper-respiratory risk; bone &amp; artery health.</span>K2 MK-7 directs calcium into bone rather than vessel walls.</td>
+            <td><strong>2,000 IU D3 + 100 mcg K2 MK-7</strong> <span class="timing">· morning with dietary fat (skip on days with 20+ min direct sun)</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🦠 Psyllium Husk</span><span class="chip">Psyllium Husk Powder</span></td>
+            <td><span class="metric">−7–9% LDL cholesterol, smoother glucose curve &amp; digestion.</span>Soluble fiber sweeps lipids and feeds gut microbiota.</td>
+            <td><strong>5 g</strong> (1 heaping tsp) in 300 ml water, drink immediately <span class="timing">· before or between meals</span><span class="warn">⚠️ Separate by at least <strong>2 hours</strong> from medications and vitamins (binds absorption).</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="group-title">🟡 Situational Block <span>(around training &amp; deep-work blocks only)</span></h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Supplement</th>
+            <th style="width: 36%;">What It Actually Does</th>
+            <th style="width: 42%;">Dosage &amp; Timing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="supp-name">🦴 Collagen + Vit C</span><span class="chip">Hydrolyzed Peptides</span></td>
+            <td><span class="metric">+15–20% collagen synthesis in tendons &amp; ligaments.</span>Raw structural peptides — works specifically when timed before mechanical load with Vitamin C.</td>
+            <td><strong>15 g collagen + 50 mg Vitamin C</strong> <span class="timing">· 45–60 min before training (visible joint results in 2–3 months)</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🩸 L-Citrulline</span><span class="chip">Pure L-Citrulline</span></td>
+            <td><span class="metric">+10–15% strength endurance (+2–5 extra reps) &amp; strong blood flow.</span>Boosts nitric oxide and delays muscle burn.</td>
+            <td><strong>6 g</strong> pure (or <strong>9 g</strong> Malate 2:1) <span class="timing">· 60 min pre-workout, lasts 2–3 hrs</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🧘 Caffeine + L-Theanine</span><span class="chip">L-Theanine</span></td>
+            <td><span class="metric">+15–20% reaction speed &amp; calm focus without jitters.</span>Smooths out coffee or matcha overstimulation.</td>
+            <td><strong>200 mg L-Theanine</strong> + <strong>1.5–2 mg/kg caffeine</strong> <span class="timing">· 100–160 mg caffeine, 30 min pre-work, ≥8 hrs before sleep</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">⚡ L-Tyrosine</span><span class="chip">Pure L-Tyrosine</span></td>
+            <td><span class="metric">Restores 15–25% of attention &amp; working memory under sleep loss or stress.</span>Rebuilds catecholamine reserves on empty-head days.</td>
+            <td><strong>2 g</strong> <span class="timing">· fasted 45 min before deep work — acute use on rough/stressed days only</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box">
+      <h3>🔵 Targeted &amp; Age 50+ (Medicine Cabinet Only)</h3>
+      <ul>
+        <li><strong>First 24h of a cold — Zinc Acetate Lozenges</strong> (strictly zero citric acid): shortens colds by <strong>30–40% (~1.5–2 days)</strong>. Dissolve ~15–18.75 mg every 3 hrs (max ~75 mg/day) for strictly <strong>5–7 days</strong>. For thick mucus, add <strong>NAC</strong> 600 mg once midday (space ≥2 hrs from zinc).</li>
+        <li><strong>Flights / Jet Lag — Low-Dose Melatonin:</strong> shifts circadian clock faster (1–2 hrs/day). Take <strong>0.5 mg</strong> 45 min before target bedtime for <strong>3–5 nights</strong>, then stop.</li>
+        <li><strong>Age 50+ (or 2–3 mo course for fatigue) — CoQ10 Ubiquinol:</strong> +10–15% exercise tolerance &amp; mitochondrial support. <strong>100 mg</strong> morning with fat.</li>
+        <li><strong>Age 50+ — Vitamin B12 Methylcobalamin:</strong> protects memory and nerves (covers age-related deficiency in 20–30% of adults 50+). <strong>500 mcg</strong> morning, 2–3×/week.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="mens">
+    <h2>Protocol 2 · Men's Vitality (4 Supplements + 2 Lifestyle Tools)</h2>
+    <p class="sec-sub">
+      Most "men's performance" bottles sell hype. Without touching hormones, only 4 non-prescription compounds and a couple of mechanical fundamentals hold up under scrutiny.
+    </p>
+
+    <h3 class="group-title">🟢 Course Foundation <span>(cumulative vascular tone &amp; libido, hormone-free)</span></h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Supplement</th>
+            <th style="width: 36%;">Mechanism &amp; Evidence</th>
+            <th style="width: 42%;">Dosage &amp; Cycling</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="supp-name">🩸 Pycnogenol®</span><span class="chip">French Pine Bark</span></td>
+            <td><span class="metric">+20–30% vascular filling &amp; endothelial tone paired with L-Citrulline.</span>Strengthens vessel walls and nitric oxide signaling.</td>
+            <td><strong>100 mg</strong> <span class="timing">· morning with food · 2 months on, 2–4 weeks off</span><span class="warn">⚠️ Pause <strong>7 days</strong> before surgery or dental extractions.</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">💪 L-Citrulline</span><span class="chip">Pure L-Citrulline</span></td>
+            <td><span class="metric">Improved firmness in ~50% of men within 4 weeks (mild baseline).</span>Primary clean precursor for nitric oxide and blood inflow.</td>
+            <td><strong>3 g/day</strong> pure (split AM/PM) for 2 months. <strong>Pre-intimacy:</strong> <strong>4 g</strong> pure 60 min prior (on gym days, 6 g pre-workout covers daily total).<span class="danger">⛔ Do NOT take on the same day as Tadalafil (blood pressure drop risk).</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🔥 Black Maca</span><span class="chip">Gelatinized / 20:1</span></td>
+            <td><span class="metric">+10–20% natural libido &amp; drive without altering testosterone.</span>Full effect builds toward week 8.</td>
+            <td><strong>3 g</strong> gelatinized powder (or equivalent 20:1 extract without BioPerine) <span class="timing">· morning with food · 10–12 weeks on, 2–4 weeks off</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="group-title">🟡 Situational Pre-Intimacy <span>(vascular density &amp; calm head)</span></h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Tool</th>
+            <th style="width: 36%;">What It Does</th>
+            <th style="width: 42%;">Protocol &amp; Hard Safety Limits</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="supp-name">🛡️ Tadalafil (Rx)</span><span class="chip">Prescription Only</span></td>
+            <td><span class="metric">Strong filling &amp; firmness up to 36 hours.</span>Non-habit-forming vascular insurance under mild performance nerves.</td>
+            <td><strong>5 mg</strong> <span class="timing">· 1.5–2 hrs prior (discuss with a doctor; not sold on iHerb)</span><span class="danger">⛔ <strong>LETHAL RISK:</strong> NEVER combine with nitrates (nitroglycerin) or <strong>poppers</strong> within 48 hrs.</span><span class="warn">⚠️ Skip L-Citrulline and grapefruit juice on Tadalafil days.</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">🧘 L-Theanine</span><span class="chip">L-Theanine</span></td>
+            <td><span class="metric">Quiets the overthinking loop without drowsiness.</span>Steadies heart rate while keeping 100% physical sensitivity.</td>
+            <td><strong>200 mg</strong> <span class="timing">· 45 min prior, active window 3–4 hrs</span></td>
+          </tr>
+          <tr>
+            <td><span class="supp-name">💧 Water + Sea Salt</span><span class="chip">Electrolytes</span></td>
+            <td><span class="metric">Raises plasma volume and prevents blood pressure dips.</span>Simple hydration anchor before intimacy.</td>
+            <td><strong>450 ml water + 1/3 tsp sea salt</strong> <span class="timing">· 60 min prior; keep heavy meals ≥2–3 hrs earlier</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box">
+      <h3>🔵 Body Mechanics (Zero Pills Needed)</h3>
+      <ul>
+        <li><strong>Soft Silicone Ring (never metal):</strong> always apply with lube. <strong>Hard cap: 30 minutes max</strong> (remove for 2+ min to restore fresh circulation). Remove immediately if skin feels cool, numb, or darkens, and always before sleep.</li>
+        <li><strong>Pelvic Floor Release + 4–6 Breathing:</strong> lifters often carry chronic pelvic tension — gently drop and relax the pelvic floor on the inhale rather than clenching. If your head starts racing: 3 slow cycles of <strong>4-sec inhale → 6-sec exhale</strong>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="method">
+    <h2>How This Protocol Survived 4 Filters (and 4 Label Traps Caught by Hand)</h2>
+    <p class="sec-sub">
+      Single-model AI prompts agree with you too easily. Here is the exact multi-agent + manual label audit pipeline that cut the original draft down to what's above.
+    </p>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">Step 01</div>
+        <h3>First AI Draft</h3>
+        <p>Audited my old multivitamins and built a first-pass daily stack. Looked impressive — and still carried plenty of marketing hype.</p>
+      </div>
+      <div class="step-card s2">
+        <div class="step-num">Step 02</div>
+        <h3>Rival AI Tear-Down</h3>
+        <p>Fed the exact table to a competing model with orders to destroy it. First line back: <em>"No, I wouldn't recommend following this protocol."</em></p>
+      </div>
+      <div class="step-card s3">
+        <div class="step-num">Step 03</div>
+        <h3>Multi-Agent PubMed Run</h3>
+        <p>Built a multi-agent research workflow in Antigravity to verify every claim against current PubMed meta-analyses and separate real gaps from nitpicks.</p>
+      </div>
+      <div class="step-card s4">
+        <div class="step-num">Step 04</div>
+        <h3>Manual Back-Label Audit</h3>
+        <p>Even verified models miss dirty SKUs. I opened every single Supplement Facts panel on iHerb by hand and killed 4 classic industry traps.</p>
+      </div>
+    </div>
+
+    <div class="trap-grid">
+      <div class="trap-card">
+        <h4>🧪 "Magnesium Bisglycinate" Buffered with Oxide</h4>
+        <p>Front label promises chelated glycinate; back label hides cheap magnesium oxide. <strong>Kept pure Albion™ TRAACS® only.</strong></p>
+      </div>
+      <div class="trap-card t2">
+        <h4>🍋 Zinc Lozenges Loaded with Citric Acid</h4>
+        <p>Citric acid binds free zinc ions and neutralizes the cold-shortening effect. <strong>Kept strictly 0-citric-acid Zinc Acetate / Cold-Eeze.</strong></p>
+      </div>
+      <div class="trap-card t3">
+        <h4>🌿 Raw Maca Starch + BioPerine®</h4>
+        <p>Raw maca starch triggers GI discomfort, and black pepper extract is unnecessary here. <strong>Kept Gelatinized / 20:1 extract with 0 BioPerine.</strong></p>
+      </div>
+      <div class="trap-card t4">
+        <h4>🐟 Cheap Omega-3 EE &amp; Vitamin K2 MK-4</h4>
+        <p>Filtered out low-absorption ethyl ester fish oils and short-half-life MK-4. <strong>Kept TG Omega-3 and pure MK-7 K2.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skus">
+    <h2>Verified Primary SKUs + Out-of-Stock Backups (iHerb)</h2>
+    <p class="sec-sub">
+      If any bottle inside a Share Cart goes Out of Stock in your region, grab the verified backup SKU right next to it — same clean Supplement Facts standard.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Item</th>
+            <th style="width: 39%;">Primary SKU (In 1-Click Cart)</th>
+            <th style="width: 39%;">Verified Backup SKU (If OOS)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Creatine (5 g)</strong></td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-sport-pure-creatine-monohydrate-unflavored-1-lb-454-g/71026?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">California Gold Nutrition Pure Creatine, 454 g</a> (<code>CGN-01059</code>)</td>
+            <td><a href="https://www.iherb.com/pr/now-foods-sports-micronized-creatine-monohydrate-1-1-lbs-500-g/687?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW Sports Micronized Creatine, 500 g</a> (<code>NOW-02038</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Magnesium Bisglycinate</strong></td>
+            <td><a href="https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW Magnesium Glycinate, 180 Tabs (TRAACS)</a> (<code>NOW-01289</code>)</td>
+            <td><a href="https://www.iherb.com/pr/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-240-veggie-caps-52-5-mg-per-capsule/162237?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Doctor's Best Albion TRAACS, 240 Caps</a> (<code>DRB-00645</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Omega-3 (TG)</strong></td>
+            <td><a href="https://www.iherb.com/pr/sports-research-omega-3-fish-oil-60-softgels/109321?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Sports Research Omega-3 TG, 60 Softgels</a> (<code>SRE-09113</code>)</td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-omega-800-90-fish-gelatin-softgels-1-000-mg-per-softgel/85180?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">California Gold Omega 800 TG, 90 Softgels</a> (<code>CGN-01266</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Vitamin D3 + K2 (MK-7)</strong></td>
+            <td><a href="https://www.iherb.com/pr/carlson-vitamin-d3-k2-120-vegetarian-capsules/116233?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Carlson Vitamin D3 + K2 MK-7, 120 Caps</a> (<code>CAR-10620</code>)</td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-vitamin-d3-k2-as-mk-7-60-veggie-capsules/124743?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">CGN D3 5000 IU + K2 MK-7 (every other day)</a> (<code>CGN-02332</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Psyllium Husk</strong></td>
+            <td><a href="https://www.iherb.com/pr/now-foods-psyllium-husk-powder-12-oz-340-g/8934?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW Psyllium Husk Powder, 340 g</a> (<code>NOW-05975</code>)</td>
+            <td><a href="https://www.iherb.com/pr/now-foods-whole-psyllium-husks-16-oz-454-g/37841?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW Whole Psyllium Husks, 454 g</a> (<code>NOW-05981</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Collagen + Vit C</strong></td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-collagenup-hydrolyzed-marine-collagen-peptides-with-hyaluronic-acid-unflavored-1-02-lb-464-g/64902?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">CGN CollagenUP Marine + Vit C, 464 g</a> (<code>CGN-01032</code>)</td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-hydrolyzed-collagen-peptides-type-i-iii-unflavored-1-01-lb-460-g/101718?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">CGN Hydrolyzed Bovine Collagen, 460 g</a> (<code>LKN-01858</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>L-Citrulline</strong></td>
+            <td><a href="https://www.iherb.com/pr/doctor-s-best-l-citrulline-powder-7-oz-200-g/69214?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Doctor's Best Pure L-Citrulline, 200 g</a> (<code>DRB-00437</code>)</td>
+            <td><a href="https://www.iherb.com/pr/allmax-essentials-citrulline-malate-2-1-10-58-oz-300-g/79811?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">ALLMAX Citrulline Malate 2:1, 300 g</a> (<code>AMX-22787</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>L-Theanine (200 mg)</strong></td>
+            <td><a href="https://www.iherb.com/pr/nutricost-l-theanine-200-mg-120-capsules/140230?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Nutricost L-Theanine 200 mg, 120 Caps</a> (<code>NCS-67937</code>)</td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-l-theanine-featuring-alphawave-200-mg-60-veggie-capsules/83280?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">CGN AlphaWave® L-Theanine, 60 Caps</a> (<code>CGN-01242</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>L-Tyrosine (2 g)</strong></td>
+            <td><a href="https://www.iherb.com/pr/now-foods-l-tyrosine-pure-powder-4-oz-113-g/839?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW L-Tyrosine Pure Powder, 113 g</a> (<code>NOW-00265</code>)</td>
+            <td><a href="https://www.iherb.com/pr/now-foods-l-tyrosine-750-mg-90-veg-capsules/6681?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW L-Tyrosine 750 mg, 90 Caps</a> (<code>NOW-00165</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Zinc Lozenges (0 Citric)</strong></td>
+            <td><a href="https://www.iherb.com/pr/life-extension-enhanced-zinc-lozenges-peppermint-30-vegetarian-lozenges-18-75-mg-per-lozenge/87151?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Life Extension Enhanced Zinc Acetate, 30 Loz.</a> (<code>LEX-19610</code>)</td>
+            <td><a href="https://www.iherb.com/pr/cold-eeze-cold-remedy-zinc-gluconate-homeopathic-natural-wild-cherry-25-lozenges/137347?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Cold-Eeze Zinc Gluconate, 25 Loz.</a> (<code>CZE-32425</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>NAC (600 mg)</strong></td>
+            <td><a href="https://www.iherb.com/pr/life-extension-n-acetyl-l-cysteine-600-mg-60-capsules/47340?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Life Extension NAC 600 mg, 60 Caps</a> (<code>LEX-15436</code>)</td>
+            <td><a href="https://www.iherb.com/pr/source-naturals-n-acetyl-cysteine-600-mg-60-tablets/144209?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Source Naturals NAC 600 mg, 60 Tabs</a> (<code>SNS-00850</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Melatonin (0.5 mg)</strong></td>
+            <td><a href="https://www.iherb.com/pr/swanson-vitamins-melatonin-extra-low-dose-500-mcg-60-vegan-caps/118320?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Swanson Extra Low Dose 500 mcg, 60 Caps</a> (<code>SWV-11648</code>)</td>
+            <td><a href="https://www.iherb.com/pr/life-extension-melatonin-500-mcg-200-vegetarian-capsules/24597?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Life Extension Melatonin 500 mcg, 200 Caps</a> (<code>LEX-10832</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>CoQ10 Ubiquinol</strong></td>
+            <td><a href="https://www.iherb.com/pr/now-foods-ubiquinol-100-mg-60-softgels/13064?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">NOW Kaneka Ubiquinol 100 mg, 60 Softgels</a> (<code>NOW-03142</code>)</td>
+            <td><a href="https://www.iherb.com/pr/qunol-mega-coq10-ubiquinol-100-mg-100-softgels/126274?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Qunol Kaneka Ubiquinol 100 mg, 100 Softgels</a> (<code>QNL-00106</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Vitamin B12 (500 mcg)</strong></td>
+            <td><a href="https://www.iherb.com/pr/life-extension-vitamin-b12-methylcobalamin-500-mcg-100-vegetarian-lozenges/3950?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Life Extension Methylcobalamin 500 mcg, 100 Loz.</a> (<code>LEX-36110</code>)</td>
+            <td><a href="https://www.iherb.com/pr/jarrow-formulas-methyl-b-12-fruit-500-mcg-100-chewable-tablets/43808?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Jarrow Methyl B-12 500 mcg, 100 Tabs</a> (<code>JRW-18015</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Pycnogenol® (100 mg)</strong></td>
+            <td><a href="https://www.iherb.com/pr/life-extension-pycnogenol-french-maritime-pine-bark-extract-100-mg-60-vegetarian-capsules/43981?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Life Extension Pycnogenol® 100 mg, 60 Caps</a> (<code>LEX-16376</code>)</td>
+            <td><a href="https://www.iherb.com/pr/california-gold-nutrition-french-maritime-pine-bark-extract-100-mg-60-veggie-capsules/79311?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">CGN Oligopin® Pine Bark 100 mg (Budget)</a> (<code>CGN-01195</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Black Maca (Gelatinized)</strong></td>
+            <td><a href="https://www.iherb.com/pr/toniiq-black-maca-20-1-120-capsules-666-mg-per-capsule/144816?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Toniiq Black Maca 20:1, 120 Caps (0 BioPerine)</a> (<code>TNQ-71600</code>)</td>
+            <td><a href="https://www.iherb.com/pr/zint-organic-gelatinized-maca-powder-16-oz-454-g/73639?rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Zint Organic Gelatinized Maca Powder, 454 g</a> (<code>ZNT-02005</code>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-card">
+      <div>
+        <strong style="font-size: 16.5px; display: block; margin-bottom: 4px;">Curious about the multi-agent AI pipelines behind this audit?</strong>
+        <span style="color: var(--muted); font-size: 14px;">I architect private local-first Python &amp; AI operations systems (Telegram bots, video factories, research agents).</span>
+      </div>
+      <a class="btn btn-primary" href="https://9nickko.github.io/">See My AI Automation Systems →</a>
+    </div>
+    <p class="disclaimer">
+      <strong>Educational Information Only:</strong> This page documents my personal research and supplement protocol. It is not medical advice, diagnosis, or treatment. Always consult a licensed physician before starting new supplements or prescription medications — especially if you take blood thinners, nitrates, blood pressure medication, or have upcoming surgery.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
