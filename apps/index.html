@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apps &amp; Live Labs · Nick Blacksmith (Mykola Kovalov)</title>
+  <meta name="description" content="Android apps and daily-running systems built by Nick Blacksmith (Mykola Kovalov): UV Safe (UV Index &amp; Vitamin D Tracker), IMhoDB, VideoStudio, and PhotoStudio.">
+  <link rel="canonical" href="https://9nickko.github.io/apps/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Apps &amp; Live Labs · Nick Blacksmith">
+  <meta property="og:description" content="UV Safe Android app, IMhoDB film archive, and local-first media studios running in production every day.">
+  <meta property="og:url" content="https://9nickko.github.io/apps/">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var t=localStorage.getItem('site-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Primary navigation">
+  <div class="wrap nav-bar">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">NB</span>
+      <span>Nick Blacksmith</span>
+    </a>
+
+    <div class="nav-center">
+      <div class="dropdown" data-open="false">
+        <button class="dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+          Projects
+          <svg class="dropdown-caret" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5"/></svg>
+        </button>
+        <div class="dropdown-panel" role="menu">
+          <a class="dropdown-item" href="/#pricing" role="menuitem">
+            <span class="dropdown-icon">⚡</span>
+            <div>
+              <strong>AI Automation</strong>
+              <span>Private 24/7 workflows &amp; Python systems</span>
+            </div>
+          </a>
+          <a class="dropdown-item" href="/supplements/" role="menuitem">
+            <span class="dropdown-icon">🧪</span>
+            <div>
+              <strong>Supplement Protocols</strong>
+              <span>14 health + 4 vitality picks &amp; 1-click iHerb carts</span>
+            </div>
+          </a>
+          <a class="dropdown-item" href="/apps/#uv-safe" role="menuitem">
+            <span class="dropdown-icon">☀️</span>
+            <div>
+              <strong>UV Safe (Android App)</strong>
+              <span>UV index, Vitamin D &amp; smart SPF timers</span>
+            </div>
+          </a>
+          <a class="dropdown-item" href="/apps/#labs" role="menuitem">
+            <span class="dropdown-icon">🎬</span>
+            <div>
+              <strong>Labs &amp; Media Systems</strong>
+              <span>VideoStudio, PhotoStudio &amp; IMhoDB</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a class="nav-link" href="#uv-safe">UV Safe</a>
+      <a class="nav-link" href="#labs">Live Labs</a>
+      <a class="nav-link" href="/supplements/">Supplements</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch color theme" title="Switch light / dark mode">
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta-desktop" href="https://t.me/Nickko" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <button class="icon-btn mobile-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <div class="mobile-group-label">Projects</div>
+    <div class="mobile-links">
+      <a href="/">⚡ AI Automation <small>Home</small></a>
+      <a href="/supplements/">🧪 Supplement Protocols <small>1-Click Carts</small></a>
+      <a href="#uv-safe">☀️ UV Safe App <small>Android</small></a>
+      <a href="#labs">🎬 Live Labs <small>Media &amp; Bots</small></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">
+      <span class="eyebrow-dot" aria-hidden="true"></span>
+      Apps &amp; Daily Tools
+    </div>
+    <h1>Apps &amp; systems I built to solve my own everyday problems.</h1>
+    <p class="lead">
+      No bloated VC apps or dark patterns — just clean utilities, honest science, and local-first tools running daily in Bali.
+    </p>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="uv-safe">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Android App</div>
+          <h2>UV Safe: UV Index &amp; Vitamin D Tracker</h2>
+          <p class="section-sub">Born from living under equatorial sun with fair skin — a simple, honest answer to "how long can I stay outside right now?"</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="project-top">
+          <span class="project-icon">☀️</span>
+          <span class="pill-tag accent">Android · Google Play Closed Testing</span>
+        </div>
+        <h3>Safe sun time, SPF re-apply timers &amp; Vitamin D estimates</h3>
+        <p style="max-width: 740px;">
+          Calculates real-time safe sun exposure based on your Fitzpatrick skin type, current UV index (MET Norway data), cloud cover, and applied SPF. Tracks estimated Vitamin D synthesis and gives clean reminders without spamming notifications.
+        </p>
+        <div class="cta-row mt-24">
+          <a class="btn btn-primary" href="https://t.me/Nickko" target="_blank" rel="noopener noreferrer">Join Android Beta (DM @Nickko)</a>
+          <a class="btn" href="/uv-safe/privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="labs">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Production Labs</div>
+          <h2>Media &amp; Automation Systems Running Daily</h2>
+          <p class="section-sub">Internal studios built for speed, zero monthly cloud rendering bills, and full privacy.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="project-top">
+            <span class="project-icon">🎬</span>
+            <span class="pill-tag accent">Local FFmpeg Studio</span>
+          </div>
+          <h3>VideoStudio</h3>
+          <p>Turns raw podcasts, vlogs, and voice notes into 1080p vertical Reels, Shorts, and TikTok edits locally with Whisper transcription, word-timed subtitles, loudness mastering, and contact-sheet QA.</p>
+        </article>
+
+        <article class="card">
+          <div class="project-top">
+            <span class="project-icon">📷</span>
+            <span class="pill-tag accent">23,000+ Photos</span>
+          </div>
+          <h3>PhotoStudio</h3>
+          <p>Hybrid computer vision pipeline sorting 23k+ RAW/JPEG shots with optical sharpness scoring, deduplication, local ONNX orientation models, and Vision AI quality curation.</p>
+        </article>
+
+        <article class="card">
+          <div class="project-top">
+            <span class="project-icon">🍿</span>
+            <span class="pill-tag">89+ Releases</span>
+          </div>
+          <h3>IMhoDB</h3>
+          <p>Automated bilingual movie &amp; series rating channel: structured scoring, verified HD posters, schema validation, and duplicate-free scheduled publishing.</p>
+        </article>
+
+        <article class="card">
+          <div class="project-top">
+            <span class="project-icon">🧪</span>
+            <span class="pill-tag">More Coming Soon</span>
+          </div>
+          <h3>Next Projects</h3>
+          <p>New tools, research breakdowns, and side projects will land here as they ship. Have an idea or want a custom system built? Message me directly.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cta-banner">
+      <div>
+        <h2>Want a private AI system built for your own workflow?</h2>
+        <p>Fixed transparent pricing ($350–$3,000), Day-1 live prototype before paying, zero sales calls.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/#pricing">See Packages &amp; Pricing →</a>
+        <a class="btn" href="https://t.me/Nickko" target="_blank" rel="noopener noreferrer">Telegram @Nickko</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 Nick Blacksmith (Mykola Kovalov)</div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/supplements/">Supplements</a>
+        <a href="/uv-safe/privacy-policy.html">UV Safe Privacy</a>
+        <a href="https://github.com/9Nickko" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js"></script>
+</body>
+</html>
