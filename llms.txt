@@ -1,13 +1,22 @@
-# Mykola (Nick) Kovalov — Local-First AI Automation & Python Pipeline Architect
+# Nick Blacksmith (Mykola Kovalov) — Local-First AI Automation & Python Pipeline Architect
 
 > Independent systems architect building private, fault-tolerant Python automation, 24/7 Telegram operations assistants, local FFmpeg short-form video factories, and ONNX/VLM media curation pipelines. Former commercial airline pilot (13 years, 3,640+ flight hours on Boeing 757/767 and Antonov An-124/148). Based in Bali (UTC+8), working remotely worldwide.
 
 ## Direct Contact & Verified Profiles
 - Website: https://9nickko.github.io/
+- Official Links Hub (SFW): https://9nickko.github.io/links/
 - Email: 9nickko@gmail.com
 - Telegram: https://t.me/Nickko (@Nickko)
+- WhatsApp: https://wa.me/380504871331
 - LinkedIn: https://www.linkedin.com/in/9nickko/
 - GitHub: https://github.com/9Nickko
+- YouTube (StrayMind): https://www.youtube.com/@9Nickko
+- Threads: https://www.threads.com/@9nickko
+- Instagram: https://www.instagram.com/9nickko/
+- TikTok: https://www.tiktok.com/@9nickko
+- X: https://x.com/9nickko
+- Facebook: https://www.facebook.com/9nickko
+- Telegram Channels: https://t.me/IMhoDb (IMhoDb movie reviews), https://t.me/stray_mind (Stray Mind blog)
 
 ## Core Value Proposition
 - Runs locally on client Windows/Linux hardware or a private $10-$20/month VPS (zero multi-tool SaaS lock-in).
@@ -46,6 +55,11 @@
 - **VideoStudio (Local AI Video Factory):** Python + FFmpeg + local Whisper large-v3-turbo pipeline turning raw podcasts/footage into 1080p 9:16 Reels, Shorts, and TikTok with word-timed ASS captions, -14 LUFS loudness mastering, and contact-sheet visual QA. $0 cloud render fees.
 - **PhotoStudio (Vision AI Archive Engine):** 4-stage hybrid pipeline deployed on 23,000+ RAW/JPEG photos using optical sharpness/EXIF filtering, deduplication, a 98.8%-accurate local ONNX orientation detector, and local Qwen-VL 1:1 inspection. Cuts cloud Vision API spend by ~95%.
 - **IMhoDB (Autonomous Publishing Pipeline):** Bilingual automated Telegram publishing engine with deterministic schema checks and live duplicate blocking. 89+ releases published at 0 min/week manual effort.
+
+## Public Apps & Evidence-Based Guides
+- **Apps & Live Labs (`/apps/`):** https://9nickko.github.io/apps/ — featuring **UV Safe (UV Index & Vitamin D Tracker)** for Android (privacy policy: https://9nickko.github.io/uv-safe/privacy-policy.html), alongside IMhoDb, VideoStudio, and PhotoStudio.
+- **Supplement Protocols (`/supplements/`):** https://9nickko.github.io/supplements/ — personal evidence-based stack (14 health + 4 men's vitality tools) filtered through multi-agent PubMed audits and manual iHerb label checks (code `DOD2698`).
+- **Official Links Hub (`/links/`):** https://9nickko.github.io/links/ — clean SFW directory of all public projects, social channels, media profiles, and direct contacts.
 
 ## Honest Fit Guidelines
 - Best fit: Founders, solo operators, agencies, clinics, hospitality teams, and creators losing 10-20+ hrs/week to manual ops/media or paying $300+/month for fragile cloud SaaS chains.
