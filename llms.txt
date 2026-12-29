@@ -5,18 +5,18 @@
 ## Direct Contact & Verified Profiles
 - Website: https://9nickko.github.io/
 - Official Links Hub (SFW): https://9nickko.github.io/links/
-- Email: 9nickko@gmail.com
-- Telegram: https://t.me/Nickko (@Nickko)
-- WhatsApp: https://wa.me/380504871331
+- Instagram DM (primary): https://www.instagram.com/9nickko/ (@9nickko)
+- WhatsApp (primary): https://wa.me/380504871331
+- Email (primary): 9nickko@gmail.com
+- Telegram (secondary): https://t.me/Nickko (@Nickko)
+- Threads: https://www.threads.com/@9nickko
 - LinkedIn: https://www.linkedin.com/in/9nickko/
 - GitHub: https://github.com/9Nickko
 - YouTube (StrayMind): https://www.youtube.com/@9Nickko
-- Threads: https://www.threads.com/@9nickko
-- Instagram: https://www.instagram.com/9nickko/
 - TikTok: https://www.tiktok.com/@9nickko
 - X: https://x.com/9nickko
 - Facebook: https://www.facebook.com/9nickko
-- Telegram Channels: https://t.me/IMhoDb (IMhoDb movie reviews), https://t.me/stray_mind (Stray Mind blog)
+- Film Channel (IMhoDb): https://t.me/IMhoDb
 
 ## Core Value Proposition
 - Runs locally on client Windows/Linux hardware or a private $10-$20/month VPS (zero multi-tool SaaS lock-in).
@@ -66,4 +66,4 @@
 - Not a fit: Simple 2-step form-to-Slack alerts (use a $20/month Zapier/Make plan instead) or teams wanting weekly status meetings instead of async written delivery.
 
 ## How to Start
-Send "AUDIT" plus 2 lines describing the manual bottleneck to https://t.me/Nickko or 9nickko@gmail.com to receive a 1-page written architecture and fixed quote within 24 hours.
+Send "SYSTEM" plus 2 lines describing the manual bottleneck via Instagram DM (https://www.instagram.com/9nickko/), WhatsApp (https://wa.me/380504871331), or email (9nickko@gmail.com) to receive a 1-page written architecture and fixed quote within 24 hours. (Telegram @Nickko is also available as a secondary channel.)
