@@ -333,6 +333,44 @@ button {
   height: 18px;
 }
 
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.lang-switch a,
+.lang-switch span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  color: var(--muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-switch a:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.lang-switch .is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
 .theme-icon-sun { display: none; }
 .theme-icon-moon { display: block; }
 

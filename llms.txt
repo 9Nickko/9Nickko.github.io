@@ -58,7 +58,7 @@
 
 ## Public Apps & Evidence-Based Guides
 - **Apps & Live Labs (`/apps/`):** https://9nickko.github.io/apps/ — featuring **UV Safe (UV Index & Vitamin D Tracker)** for Android (privacy policy: https://9nickko.github.io/uv-safe/privacy-policy.html), alongside IMhoDb, VideoStudio, and PhotoStudio.
-- **Supplement Protocols (`/supplements/`):** https://9nickko.github.io/supplements/ — personal evidence-based stack (14 health + 4 men's vitality tools) filtered through multi-agent PubMed audits and manual iHerb label checks (code `DOD2698`).
+- **Supplement Protocols (`/supplements/` · RU: `/supplements/ru/`):** https://9nickko.github.io/supplements/ (Russian edition: https://9nickko.github.io/supplements/ru/) — personal evidence-based stack (14 health + 4 men's vitality tools) filtered through multi-agent PubMed audits and manual iHerb label checks (code `DOD2698`).
 - **Official Links Hub (`/links/`):** https://9nickko.github.io/links/ — clean SFW directory of all public projects, social channels, media profiles, and direct contacts.
 
 ## Honest Fit Guidelines
