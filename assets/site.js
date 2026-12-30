@@ -105,15 +105,61 @@
     });
   });
 
+  // 5. Category Filters (e.g. iHerb Carts)
+  function applyCategoryFilter(group, val) {
+    if (!group) return;
+    var buttons = group.querySelectorAll("[data-filter]");
+    var items = group.querySelectorAll("[data-category]");
+    var valid = false;
+    buttons.forEach(function (b) {
+      if (b.getAttribute("data-filter") === val) valid = true;
+    });
+    if (!valid) return;
+    buttons.forEach(function (b) {
+      var active = b.getAttribute("data-filter") === val;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    items.forEach(function (item) {
+      var cat = item.getAttribute("data-category");
+      item.hidden = val !== "all" && cat !== val;
+    });
+  }
+
+  document.querySelectorAll("[data-filter-group]").forEach(function (group) {
+    var buttons = group.querySelectorAll("[data-filter]");
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyCategoryFilter(group, btn.getAttribute("data-filter"));
+      });
+    });
+    var def = group.getAttribute("data-filter-default");
+    if (def) applyCategoryFilter(group, def);
+  });
+
   function applyHashTab() {
     var h = (window.location.hash || "").replace(/^#/, "").toLowerCase();
-    var map = { health: "tab-health", mens: "tab-mens", audit: "tab-audit", skus: "tab-skus" };
-    if (!map[h]) return;
-    var group = document.querySelector("[data-tabs]");
-    if (!group) return;
-    if (activateTab(group, map[h])) {
-      var sec = document.getElementById("protocols") || group;
-      setTimeout(function () { sec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+    var tabMap = { health: "tab-health", mens: "tab-mens", audit: "tab-audit", skus: "tab-skus" };
+    var tabGroup = document.querySelector("[data-tabs]");
+    var filterGroup = document.querySelector("[data-filter-group]");
+    var fullGuide = document.getElementById("full-guide");
+
+    if (h === "health" || h === "mens") {
+      if (filterGroup) applyCategoryFilter(filterGroup, h);
+      if (tabGroup && tabMap[h]) activateTab(tabGroup, tabMap[h]);
+      var cartsSec = document.getElementById("carts");
+      if (cartsSec) {
+        setTimeout(function () { cartsSec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+      }
+      return;
+    }
+
+    if (h === "audit" || h === "skus") {
+      if (fullGuide) fullGuide.open = true;
+      if (tabGroup && activateTab(tabGroup, tabMap[h])) {
+        var sec = document.getElementById("protocols") || tabGroup;
+        setTimeout(function () { sec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+      }
     }
   }
   applyHashTab();
@@ -128,21 +174,52 @@
     });
   });
 
-  // 5. Category Filters (e.g. iHerb Carts)
-  document.querySelectorAll("[data-filter-group]").forEach(function (group) {
-    var buttons = group.querySelectorAll("[data-filter]");
-    var items = group.querySelectorAll("[data-category]");
-    buttons.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var val = btn.getAttribute("data-filter");
-        buttons.forEach(function (b) { b.classList.toggle("active", b === btn); });
-        items.forEach(function (item) {
-          var cat = item.getAttribute("data-category");
-          item.hidden = val !== "all" && cat !== val;
-        });
+  // 5b. Cheat-Sheet Lightbox Modal
+  var lb = document.querySelector("[data-lightbox]");
+  if (lb) {
+    var lbImg = lb.querySelector("[data-lightbox-img]");
+    var lbTitle = lb.querySelector("[data-lightbox-title]");
+    var lbRaw = lb.querySelector("[data-lightbox-raw]");
+    var lbClose = lb.querySelector("[data-lightbox-close]");
+
+    function closeLightbox() {
+      lb.classList.remove("open");
+      lb.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("lightbox-locked");
+    }
+
+    function openLightbox(src, title, alt) {
+      if (lbImg) {
+        lbImg.src = src;
+        lbImg.alt = alt || title || "";
+      }
+      if (lbTitle) lbTitle.textContent = title || "";
+      if (lbRaw) lbRaw.href = src;
+      lb.classList.add("open");
+      lb.setAttribute("aria-hidden", "false");
+      document.body.classList.add("lightbox-locked");
+      var bodyEl = lb.querySelector(".lightbox-body");
+      if (bodyEl) bodyEl.scrollTop = 0;
+    }
+
+    document.querySelectorAll("[data-lightbox-src]").forEach(function (trigger) {
+      trigger.addEventListener("click", function () {
+        openLightbox(
+          trigger.getAttribute("data-lightbox-src"),
+          trigger.getAttribute("data-lightbox-title"),
+          trigger.getAttribute("data-lightbox-alt")
+        );
       });
     });
-  });
+
+    if (lbClose) lbClose.addEventListener("click", closeLightbox);
+    lb.addEventListener("click", function (e) {
+      if (e.target === lb) closeLightbox();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lb.classList.contains("open")) closeLightbox();
+    });
+  }
 
   // 6. Live Search Filter (e.g. Backup SKUs)
   document.querySelectorAll("[data-search-input]").forEach(function (input) {

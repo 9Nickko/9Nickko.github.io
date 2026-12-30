@@ -71,7 +71,8 @@
       </div>
 
       <a class="nav-link" href="#carts">Корзины</a>
-      <a class="nav-link" href="#protocols">Протоколы</a>
+      <a class="nav-link" href="#cheatsheet">Шпаргалка</a>
+      <a class="nav-link" href="#protocols">Разбор</a>
       <a class="nav-link" href="/apps/">Приложения</a>
       <a class="nav-link" href="/links/">Ссылки</a>
     </div>
@@ -95,8 +96,9 @@
   <div class="mobile-drawer" data-mobile-drawer>
     <div class="mobile-group-label">На этой странице</div>
     <div class="mobile-links">
-      <a href="#carts">🛒 Корзины iHerb в 1 клик <small>5 сборок</small></a>
-      <a href="#protocols">📋 Таблицы и разбор <small>14 + 4 + отбор + SKU</small></a>
+      <a href="#carts">🛒 Корзины iHerb в 1 клик <small>3 + 2 сборки</small></a>
+      <a href="#cheatsheet">📋 Шпаргалка по приёму <small>открыть картинкой</small></a>
+      <a href="#protocols">📖 Подробный разбор <small>14 + 4 + SKU</small></a>
     </div>
     <div class="mobile-group-label">Проекты и связь</div>
     <div class="mobile-links">
@@ -110,56 +112,36 @@
   </div>
 </nav>
 
-<header class="hero">
-  <div class="wrap hero-split">
-    <div>
-      <div class="eyebrow">
-        <span class="eyebrow-dot" aria-hidden="true"></span>
-        Проверено в декабре 2026 &middot; PubMed + ручной разбор этикеток
-      </div>
-      <h1>18 добавок, которые выжили после жёсткого отбора</h1>
-      <p class="lead">
-        14 позиций на каждый день и под задачи плюс 4 мужских инструмента без гормонов. Сначала стравил разные ИИ-модели громить мой же черновик по мета-анализам, а потом руками открыл Supplement Facts каждой банки на iHerb, чтобы выкинуть скрытые дешёвые замены.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#carts">Готовые корзины iHerb</a>
-        <a class="btn" href="#protocols">Смотреть протоколы ↓</a>
-      </div>
-
-      <div class="code-copy-bar">
-        <span>Код на скидку iHerb уже вшит в корзины:</span>
-        <span class="code-chip">DOD2698</span>
-        <button class="copy-btn" type="button" data-copy="DOD2698" data-copy-done="✓ Скопировано">Скопировать</button>
-        <span style="color:var(--muted);font-size:12.5px;">−10% новым &middot; −5% повторным</span>
-      </div>
-    </div>
-
-    <figure class="hero-media">
-      <img src="../stack-real.jpg" alt="Реальный стол Ника с банками добавок: Креатин, L-Цитруллин, Магний бисглицинат, Чёрная Мака, Пикногенол, Коллаген, CoQ10, Цинк, Витамин C" loading="eager">
-      <figcaption>Мой реальный стол, не рекламная раскладка. У каждой банки ниже лично проверил оборот Supplement Facts.</figcaption>
-    </figure>
-  </div>
-</header>
-
 <main>
-  <!-- 1-CLICK CARTS -->
-  <section class="section" id="carts">
-    <div class="wrap" data-filter-group>
-      <div class="section-head">
-        <div>
-          <div class="section-kicker">Готовые сборки</div>
-          <h2>Корзины iHerb в один клик</h2>
-          <p class="section-sub">Без буферного оксида магния, без лимонной кислоты в цинке, чистый K2 MK-7 и Омега-3 в форме TG. Открой нужную корзину и свободно убери лишнее перед заказом.</p>
+  <!-- TOP: 1-CLICK CARTS IMMEDIATELY ABOVE THE FOLD -->
+  <header class="supp-top" id="carts">
+    <div class="wrap" data-filter-group data-filter-default="health">
+      <div class="supp-intro">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Декабрь 2026 &middot; PubMed + ручная проверка этикеток iHerb
+        </div>
+        <h1>Готовые корзины БАДов на iHerb</h1>
+        <p class="lead">
+          18 проверенных добавок без скрытых наполнителей. Выбирай нужную сборку — лишнее можно спокойно убрать прямо в корзине.
+        </p>
+      </div>
+
+      <div class="supp-toolbar">
+        <div class="tab-bar" role="group" aria-label="Категория корзин">
+          <button class="tab-btn active" type="button" data-filter="health" aria-pressed="true">Здоровье (3)</button>
+          <button class="tab-btn" type="button" data-filter="mens" aria-pressed="false">Мужское (2)</button>
+          <button class="tab-btn" type="button" data-filter="all" aria-pressed="false">Все (5)</button>
         </div>
 
-        <div class="tab-bar" role="group" aria-label="Фильтр корзин" style="margin-bottom:0;">
-          <button class="tab-btn active" type="button" data-filter="all">Все (5)</button>
-          <button class="tab-btn" type="button" data-filter="health">Здоровье (3)</button>
-          <button class="tab-btn" type="button" data-filter="mens">Мужское (2)</button>
+        <div class="code-copy-inline">
+          <span>Скидка 5–10%:</span>
+          <span class="code-chip">DOD2698</span>
+          <button class="copy-btn" type="button" data-copy="DOD2698" data-copy-done="✓ Готово">Скопировать</button>
         </div>
       </div>
 
-      <div class="cart-grid">
+      <div class="cart-grid-3">
         <article class="cart-card featured" data-category="health">
           <div>
             <div class="cart-top">
@@ -167,7 +149,7 @@
               <span class="cart-price">~$110</span>
             </div>
             <h3>База на каждый день (5 банок)</h3>
-            <p>Чистый креатин моногидрат, магний бисглицинат Albion™ TRAACS®, Омега-3 TG (1000 мг EPA+DHA), витамин D3 2000 IU + K2 MK-7, псиллиум.</p>
+            <p>Креатин моногидрат, магний бисглицинат Albion™ TRAACS®, Омега-3 TG (1000 мг EPA+DHA), витамин D3 2000 IU + K2 MK-7, псиллиум.</p>
           </div>
           <a class="btn btn-primary" href="https://www.iherb.com/tr/cb?pcodes=CGN-01059qty1_NOW-01289qty1_SRE-09113qty1_CAR-10620qty1_NOW-05975qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Открыть базу на iHerb →</a>
         </article>
@@ -190,13 +172,13 @@
               <span class="pill-tag">🔵 Аптечка и 50+</span>
               <span class="cart-price">~$60</span>
             </div>
-            <h3>Простуда, перелёты и 50+ (5 банок)</h3>
+            <h3>Аптечка и 50+ (5 банок)</h3>
             <p>Пастилки цинка ацетата (0 лимонной кислоты), NAC 600 мг, мелатонин 0,5 мг, коэнзим Q10 Kaneka Ubiquinol 100 мг, B12 метилкобаламин 500 мкг.</p>
           </div>
           <a class="btn" href="https://www.iherb.com/tr/cb?pcodes=LEX-19610qty1_LEX-15436qty1_SWV-11648qty1_NOW-03142qty1_LEX-36110qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Открыть аптечку на iHerb →</a>
         </article>
 
-        <article class="cart-card" data-category="mens">
+        <article class="cart-card" data-category="mens" hidden>
           <div>
             <div class="cart-top">
               <span class="pill-tag warm">🔥 Мужское · Основная</span>
@@ -205,10 +187,10 @@
             <h3>Мужское здоровье (4 банки)</h3>
             <p>Оригинальный французский Pycnogenol® 100 мг (курс на 2 мес.), чистый L-цитруллин, чёрная мака 20:1 (без BioPerine), L-теанин 200 мг.</p>
           </div>
-          <a class="btn" href="https://www.iherb.com/tr/cb?pcodes=LEX-16376qty1_DRB-00437qty1_TNQ-71600qty1_NCS-67937qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Открыть мужскую корзину →</a>
+          <a class="btn btn-primary" href="https://www.iherb.com/tr/cb?pcodes=LEX-16376qty1_DRB-00437qty1_TNQ-71600qty1_NCS-67937qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Открыть мужскую корзину →</a>
         </article>
 
-        <article class="cart-card" data-category="mens">
+        <article class="cart-card" data-category="mens" hidden>
           <div>
             <div class="cart-top">
               <span class="pill-tag">💡 Мужское · Бюджет</span>
@@ -221,7 +203,7 @@
         </article>
       </div>
 
-      <div class="mt-24">
+      <div class="mt-16">
         <details class="drawer">
           <summary>
             <div class="drawer-title-wrap">
@@ -240,18 +222,63 @@
         </details>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- INTERACTIVE PROTOCOL EXPLORER -->
-  <section class="section" id="protocols">
-    <div class="wrap" data-tabs>
+  <!-- CLICKABLE VISUAL CHEAT-SHEETS (EXPAND ONLY ON CLICK) -->
+  <section class="section" id="cheatsheet">
+    <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Подробный гид</div>
-          <h2>Дозировки, время приёма и разбор этикеток</h2>
-          <p class="section-sub">Переключай вкладки и раскрывай только нужные блоки — удобно читать с телефона без бесконечной простыни.</p>
+          <div class="section-kicker">Как и когда принимать</div>
+          <h2>Шпаргалки на одном листе</h2>
+          <p class="section-sub">Нажми на карточку, чтобы открыть таблицу крупно — с дозировками, временем приёма, несовместимостями и предупреждениями.</p>
         </div>
       </div>
+
+      <div class="cheat-grid">
+        <button class="cheat-card" type="button"
+                data-lightbox-src="../cheat-health-ru.png"
+                data-lightbox-title="БАДы Здоровья — шпаргалка (14 добавок)"
+                data-lightbox-alt="Таблица БАДы Здоровья: базовый фундамент, ситуативный блок, аптечка и 50+">
+          <div class="cheat-thumb">
+            <img src="../cheat-health-ru.png" alt="Превью таблицы БАДы Здоровья (14 добавок)" loading="lazy">
+            <span class="cheat-zoom-pill">🔍 Открыть таблицу</span>
+          </div>
+          <div class="cheat-meta">
+            <strong>🟢 БАДы Здоровья (14 добавок)</strong>
+            <span>База, тренировки, фокус, простуда и 50+ — дозировки, время и что с чем разносить.</span>
+          </div>
+        </button>
+
+        <button class="cheat-card" type="button"
+                data-lightbox-src="../cheat-mens-ru.png"
+                data-lightbox-title="Мужское здоровье — шпаргалка (4 добавки + механика)"
+                data-lightbox-alt="Таблица Мужское здоровье: курсовой фундамент, ситуативный блок и механика тела">
+          <div class="cheat-thumb">
+            <img src="../cheat-mens-ru.png" alt="Превью таблицы Мужское здоровье (4 добавки)" loading="lazy">
+            <span class="cheat-zoom-pill">🔍 Открыть таблицу</span>
+          </div>
+          <div class="cheat-meta">
+            <strong>🔥 Мужское здоровье (4 добавки + механика)</strong>
+            <span>Негормональный курс для сосудов и либидо, ситуативный блок и жёсткие ограничения.</span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLAPSIBLE DEEP GUIDE (COLLAPSED BY DEFAULT — ZERO OVERLOAD) -->
+  <section class="section" id="protocols">
+    <div class="wrap">
+      <details class="drawer drawer-major" id="full-guide">
+        <summary>
+          <div class="drawer-title-wrap">
+            <span>📖 Подробный разбор, фото стола и резервные банки (если чего-то нет в наличии)</span>
+            <span class="drawer-sub">Текстовая версия протоколов, история ИИ-отбора и 16 проверенных замен с поиском</span>
+          </div>
+          <span class="drawer-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="drawer-body" data-tabs>
 
       <div class="tab-bar" role="tablist" aria-label="Разделы протокола">
         <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tab-health">Здоровье (14)</button>
@@ -647,6 +674,10 @@
 
       <!-- TAB 3: HOW IT WAS AUDITED -->
       <div class="tab-panel" data-tab-panel="tab-audit">
+        <figure class="audit-photo">
+          <img src="../stack-real.jpg" alt="Реальный стол Ника с банками добавок: Креатин, L-Цитруллин, Магний бисглицинат, Чёрная Мака, Пикногенол, Коллаген, CoQ10, Цинк, Витамин C" loading="lazy">
+          <figcaption>Мой реальный стол, не рекламная раскладка. У каждой банки проверил оборот Supplement Facts.</figcaption>
+        </figure>
         <div class="grid-2">
           <div class="card">
             <span class="pill-tag accent">Шаг 01</span>
@@ -794,6 +825,8 @@
           </div>
         </div>
       </div>
+        </div>
+      </details>
     </div>
   </section>
 </main>
@@ -829,6 +862,21 @@
     </p>
   </div>
 </footer>
+
+<div class="lightbox-backdrop" data-lightbox role="dialog" aria-modal="true" aria-hidden="true" aria-label="Шпаргалка по приёму добавок">
+  <div class="lightbox-dialog">
+    <div class="lightbox-head">
+      <div class="lightbox-title" data-lightbox-title>Шпаргалка</div>
+      <div class="lightbox-actions">
+        <a class="btn btn-sm" href="../cheat-health-ru.png" target="_blank" rel="noopener noreferrer" data-lightbox-raw>Открыть оригинал ↗</a>
+        <button class="btn btn-sm btn-primary" type="button" data-lightbox-close>✕ Закрыть</button>
+      </div>
+    </div>
+    <div class="lightbox-body">
+      <img src="../cheat-health-ru.png" alt="" data-lightbox-img>
+    </div>
+  </div>
+</div>
 
 <script src="/assets/site.js"></script>
 </body>

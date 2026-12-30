@@ -71,7 +71,8 @@
       </div>
 
       <a class="nav-link" href="#carts">1-Click Carts</a>
-      <a class="nav-link" href="#protocols">Protocols</a>
+      <a class="nav-link" href="#cheatsheet">Cheat Sheet</a>
+      <a class="nav-link" href="#protocols">Full Guide</a>
       <a class="nav-link" href="/apps/">Apps</a>
       <a class="nav-link" href="/links/">Links</a>
     </div>
@@ -95,8 +96,9 @@
   <div class="mobile-drawer" data-mobile-drawer>
     <div class="mobile-group-label">On This Page</div>
     <div class="mobile-links">
-      <a href="#carts">🛒 1-Click iHerb Carts <small>5 stacks</small></a>
-      <a href="#protocols">📋 Supplement Protocols <small>14 + 4 + Audit + SKUs</small></a>
+      <a href="#carts">🛒 1-Click iHerb Carts <small>3 + 2 stacks</small></a>
+      <a href="#cheatsheet">📋 Dosage Cheat Sheets <small>tap to expand</small></a>
+      <a href="#protocols">📖 Full Guide &amp; SKUs <small>14 + 4 + backups</small></a>
     </div>
     <div class="mobile-group-label">All Projects</div>
     <div class="mobile-links">
@@ -110,61 +112,41 @@
   </div>
 </nav>
 
-<header class="hero">
-  <div class="wrap hero-split">
-    <div>
-      <div class="eyebrow">
-        <span class="eyebrow-dot" aria-hidden="true"></span>
-        Audited Dec 2026 &middot; PubMed + Manual Label Checks
-      </div>
-      <h1>18 Supplements That Survived Multi-Agent Fact-Checking</h1>
-      <p class="lead">
-        14 daily &amp; situational health tools plus 4 men's vitality picks. I pitted AI models against each other on PubMed meta-analyses, then opened every iHerb Supplement Facts panel by hand to remove hidden fillers.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#carts">Open 1-Click iHerb Carts</a>
-        <a class="btn" href="#protocols">Explore Protocols ↓</a>
-      </div>
-
-      <div class="code-copy-bar">
-        <span>iHerb discount code built into all carts:</span>
-        <span class="code-chip">DOD2698</span>
-        <button class="copy-btn" type="button" data-copy="DOD2698">Copy</button>
-        <span style="color:var(--muted);font-size:12.5px;">10% off new &middot; 5% repeat</span>
-      </div>
-    </div>
-
-    <figure class="hero-media">
-      <img src="stack-real.jpg" alt="Nick's actual desk with daily supplements: Creatine Monohydrate, L-Citrulline, Magnesium Bisglycinate, Black Maca, Pycnogenol, Collagen, CoQ10, Zinc, Vitamin C" loading="eager">
-      <figcaption>My actual desk stack — not a sponsored flat-lay. Every bottle below was verified by Supplement Facts.</figcaption>
-    </figure>
-  </div>
-</header>
-
 <main>
-  <!-- 1-CLICK CARTS -->
-  <section class="section" id="carts">
-    <div class="wrap" data-filter-group>
-      <div class="section-head">
-        <div>
-          <div class="section-kicker">Ready-to-Order Stacks</div>
-          <h2>One-Click iHerb Carts</h2>
-          <p class="section-sub">Zero buffered magnesium oxide, zero citric acid in zinc lozenges, pure MK-7 K2, and TG Omega-3. Click any cart to load all items — edit freely before checkout.</p>
+  <!-- TOP: 1-CLICK CARTS IMMEDIATELY ABOVE THE FOLD -->
+  <header class="supp-top" id="carts">
+    <div class="wrap" data-filter-group data-filter-default="health">
+      <div class="supp-intro">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Dec 2026 &middot; PubMed + Manual iHerb Label Checks
+        </div>
+        <h1>Verified 1-Click iHerb Carts</h1>
+        <p class="lead">
+          18 research-backed picks with zero hidden fillers. Pick a stack below — you can freely remove any item before checkout.
+        </p>
+      </div>
+
+      <div class="supp-toolbar">
+        <div class="tab-bar" role="group" aria-label="Filter carts">
+          <button class="tab-btn active" type="button" data-filter="health" aria-pressed="true">Daily Health (3)</button>
+          <button class="tab-btn" type="button" data-filter="mens" aria-pressed="false">Men's (2)</button>
+          <button class="tab-btn" type="button" data-filter="all" aria-pressed="false">All (5)</button>
         </div>
 
-        <div class="tab-bar" role="group" aria-label="Filter carts" style="margin-bottom:0;">
-          <button class="tab-btn active" type="button" data-filter="all">All (5)</button>
-          <button class="tab-btn" type="button" data-filter="health">Daily Health (3)</button>
-          <button class="tab-btn" type="button" data-filter="mens">Men's Vitality (2)</button>
+        <div class="code-copy-inline">
+          <span>5–10% off code:</span>
+          <span class="code-chip">DOD2698</span>
+          <button class="copy-btn" type="button" data-copy="DOD2698">Copy</button>
         </div>
       </div>
 
-      <div class="cart-grid">
+      <div class="cart-grid-3">
         <article class="cart-card featured" data-category="health">
           <div>
             <div class="cart-top">
               <span class="pill-tag accent">🟢 Core Foundation</span>
-              <span class="cart-price">~$107</span>
+              <span class="cart-price">~$110</span>
             </div>
             <h3>Daily Base Stack (5 Items)</h3>
             <p>Pure Creatine Monohydrate, Albion™ Magnesium Bisglycinate, Omega-3 TG (1000 mg EPA+DHA), Vitamin D3 2000 IU + K2 MK-7, Psyllium Husk Powder.</p>
@@ -176,7 +158,7 @@
           <div>
             <div class="cart-top">
               <span class="pill-tag">🟢+🟡 Full Health</span>
-              <span class="cart-price">~$196</span>
+              <span class="cart-price">~$200</span>
             </div>
             <h3>Base + Sport &amp; Focus (9 Items)</h3>
             <p>All 5 Core Base items plus Marine CollagenUP (with Vitamin C), Pure L-Citrulline Powder, L-Theanine 200 mg, and Pure L-Tyrosine Powder.</p>
@@ -188,7 +170,7 @@
           <div>
             <div class="cart-top">
               <span class="pill-tag">🔵 Targeted &amp; 50+</span>
-              <span class="cart-price">~$59</span>
+              <span class="cart-price">~$60</span>
             </div>
             <h3>Cold Kit, Jet Lag &amp; 50+ (5 Items)</h3>
             <p>Zinc Acetate Lozenges (0 citric acid), NAC 600 mg, Low-Dose Melatonin 0.5 mg, Kaneka Ubiquinol CoQ10 100 mg, Methylcobalamin B12 500 mcg.</p>
@@ -196,23 +178,23 @@
           <a class="btn" href="https://www.iherb.com/tr/cb?pcodes=LEX-19610qty1_LEX-15436qty1_SWV-11648qty1_NOW-03142qty1_LEX-36110qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Targeted Kit on iHerb →</a>
         </article>
 
-        <article class="cart-card" data-category="mens">
+        <article class="cart-card" data-category="mens" hidden>
           <div>
             <div class="cart-top">
               <span class="pill-tag warm">🔥 Men's Vitality · Main</span>
-              <span class="cart-price">~$117</span>
+              <span class="cart-price">~$120</span>
             </div>
             <h3>Men's Vitality Core (4 Items)</h3>
             <p>Original French Pycnogenol® 100 mg (2-mo course), Pure L-Citrulline Powder, Black Maca 20:1 Extract (no BioPerine), L-Theanine 200 mg.</p>
           </div>
-          <a class="btn" href="https://www.iherb.com/tr/cb?pcodes=LEX-16376qty1_DRB-00437qty1_TNQ-71600qty1_NCS-67937qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Men's Cart on iHerb →</a>
+          <a class="btn btn-primary" href="https://www.iherb.com/tr/cb?pcodes=LEX-16376qty1_DRB-00437qty1_TNQ-71600qty1_NCS-67937qty1&amp;v=2&amp;rcode=DOD2698" target="_blank" rel="noopener noreferrer sponsored">Open Men's Cart on iHerb →</a>
         </article>
 
-        <article class="cart-card" data-category="mens">
+        <article class="cart-card" data-category="mens" hidden>
           <div>
             <div class="cart-top">
               <span class="pill-tag">💡 Men's · Budget Swap</span>
-              <span class="cart-price">~$73</span>
+              <span class="cart-price">~$75</span>
             </div>
             <h3>Men's Budget Swap (4 Items)</h3>
             <p>Oligopin® French Pine Bark instead of trademarked Pycnogenol®, Pure L-Citrulline, Organic Gelatinized Maca Powder, L-Theanine 200 mg.</p>
@@ -221,8 +203,8 @@
         </article>
       </div>
 
-      <!-- Collapsible shipping / Bali note so it doesn't clutter the page -->
-      <div class="mt-24">
+      <!-- Collapsible shipping / Bali note -->
+      <div class="mt-16">
         <details class="drawer">
           <summary>
             <div class="drawer-title-wrap">
@@ -241,18 +223,63 @@
         </details>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- INTERACTIVE PROTOCOL EXPLORER (ZERO ENDLESS SCROLL!) -->
-  <section class="section" id="protocols">
-    <div class="wrap" data-tabs>
+  <!-- CLICKABLE VISUAL CHEAT-SHEETS (EXPAND ONLY ON CLICK) -->
+  <section class="section" id="cheatsheet">
+    <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Interactive Protocol Guide</div>
-          <h2>Dosages, Timing &amp; Label Audit</h2>
-          <p class="section-sub">Switch tabs and open only the blocks you care about — everything stays clean and readable on mobile.</p>
+          <div class="section-kicker">How &amp; When to Take</div>
+          <h2>One-Page Dosage Cheat Sheets</h2>
+          <p class="section-sub">Tap a card to open the full high-res chart — dosages, timing, interactions, and safety notes in one glance.</p>
         </div>
       </div>
+
+      <div class="cheat-grid">
+        <button class="cheat-card" type="button"
+                data-lightbox-src="cheat-health-en.png"
+                data-lightbox-title="Daily Health Protocol — Cheat Sheet (14 Supplements)"
+                data-lightbox-alt="14 Health Supplements chart: core daily foundation, situational workouts and focus, medicine cabinet and age 50+">
+          <div class="cheat-thumb">
+            <img src="cheat-health-en.png" alt="Preview of 14 Health Supplements cheat sheet" loading="lazy">
+            <span class="cheat-zoom-pill">🔍 Open Full Chart</span>
+          </div>
+          <div class="cheat-meta">
+            <strong>🟢 Daily Health (14 Supplements)</strong>
+            <span>Core foundation, training, deep focus, cold kit &amp; 50+ — exact dosages, timing, and separation rules.</span>
+          </div>
+        </button>
+
+        <button class="cheat-card" type="button"
+                data-lightbox-src="cheat-mens-en.png"
+                data-lightbox-title="Men's Vitality Protocol — Cheat Sheet (4 Supplements + Mechanics)"
+                data-lightbox-alt="Men's Vitality chart: hormone-free course foundation, situational pre-intimacy, body mechanics">
+          <div class="cheat-thumb">
+            <img src="cheat-mens-en.png" alt="Preview of Men's Vitality cheat sheet" loading="lazy">
+            <span class="cheat-zoom-pill">🔍 Open Full Chart</span>
+          </div>
+          <div class="cheat-meta">
+            <strong>🔥 Men's Vitality (4 Supplements + 2 Mechanics)</strong>
+            <span>Hormone-free vascular &amp; libido course, situational protocol, and hard safety limits.</span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLAPSIBLE DEEP GUIDE (COLLAPSED BY DEFAULT — ZERO OVERLOAD) -->
+  <section class="section" id="protocols">
+    <div class="wrap">
+      <details class="drawer drawer-major" id="full-guide">
+        <summary>
+          <div class="drawer-title-wrap">
+            <span>📖 Full Text Guide, Desk Photo &amp; Backup SKUs (if anything is out of stock)</span>
+            <span class="drawer-sub">Detailed breakdowns, how the multi-agent audit ran, and 16 verified backups with live search</span>
+          </div>
+          <span class="drawer-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="drawer-body" data-tabs>
 
       <div class="tab-bar" role="tablist" aria-label="Protocol sections">
         <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tab-health">Daily Health (14)</button>
@@ -648,6 +675,10 @@
 
       <!-- TAB 3: HOW IT WAS AUDITED -->
       <div class="tab-panel" data-tab-panel="tab-audit">
+        <figure class="audit-photo">
+          <img src="stack-real.jpg" alt="Nick's actual desk with daily supplements: Creatine Monohydrate, L-Citrulline, Magnesium Bisglycinate, Black Maca, Pycnogenol, Collagen, CoQ10, Zinc, Vitamin C" loading="lazy">
+          <figcaption>My actual desk stack — not a sponsored flat-lay. Every bottle below was verified by Supplement Facts.</figcaption>
+        </figure>
         <div class="grid-2">
           <div class="card">
             <span class="pill-tag accent">Step 01</span>
@@ -795,6 +826,8 @@
           </div>
         </div>
       </div>
+        </div>
+      </details>
     </div>
   </section>
 </main>
@@ -813,7 +846,7 @@
     </div>
 
     <div class="footer-bottom">
-      <div>&copy; 2026 Nick Blacksmith (Mykola Kovalov)</div>
+      <div>&copy; 2026 Nick Blacksmith</div>
       <div class="footer-links">
         <a href="/">Home</a>
         <a href="/apps/">Apps</a>
@@ -829,6 +862,21 @@
     </p>
   </div>
 </footer>
+
+<div class="lightbox-backdrop" data-lightbox role="dialog" aria-modal="true" aria-hidden="true" aria-label="Dosage cheat sheet">
+  <div class="lightbox-dialog">
+    <div class="lightbox-head">
+      <div class="lightbox-title" data-lightbox-title>Cheat Sheet</div>
+      <div class="lightbox-actions">
+        <a class="btn btn-sm" href="cheat-health-en.png" target="_blank" rel="noopener noreferrer" data-lightbox-raw>Open Full Size ↗</a>
+        <button class="btn btn-sm btn-primary" type="button" data-lightbox-close>✕ Close</button>
+      </div>
+    </div>
+    <div class="lightbox-body">
+      <img src="cheat-health-en.png" alt="" data-lightbox-img>
+    </div>
+  </div>
+</div>
 
 <script src="/assets/site.js"></script>
 </body>

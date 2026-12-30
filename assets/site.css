@@ -1804,3 +1804,278 @@ body.links-page {
   .lh-contact-btn { font-size: 12px; gap: 4px; padding: 0 6px; }
   .lh-card-sub { font-size: 12px; }
 }
+
+/* ---------- Supplements Compact Cart-First UX & Cheat-Sheet Lightbox ---------- */
+.supp-top {
+  padding: 28px 0 36px;
+  background: radial-gradient(ellipse 75% 55% at 50% -14%, var(--accent-soft), transparent 72%);
+}
+
+@media (max-width: 680px) {
+  .supp-top { padding: 18px 0 28px; }
+}
+
+.supp-intro {
+  margin-bottom: 20px;
+}
+
+.supp-intro .eyebrow {
+  margin-bottom: 12px;
+}
+
+.supp-intro h1 {
+  font-size: clamp(24px, 3.6vw, 36px);
+  margin: 0 0 8px;
+  line-height: 1.15;
+}
+
+.supp-intro .lead {
+  font-size: clamp(14.5px, 1.7vw, 16.5px);
+  margin: 0 0 14px;
+  max-width: 680px;
+}
+
+.supp-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.supp-toolbar .tab-bar {
+  margin-bottom: 0;
+}
+
+.code-copy-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 6px 8px 6px 12px;
+  border-radius: 11px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.cart-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .cart-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .cart-grid-3 { grid-template-columns: 1fr; gap: 12px; }
+  .supp-top .cart-card { padding: 16px; gap: 12px; }
+  .supp-top .cart-card h3 { font-size: 16.5px; }
+  .supp-top .cart-price { font-size: 17.5px; }
+  .code-copy-inline { width: 100%; justify-content: space-between; flex-wrap: nowrap; font-size: 12.5px; gap: 6px; padding: 6px 8px 6px 10px; }
+  .supp-toolbar .tab-bar { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
+  .supp-toolbar .tab-btn { padding: 8px 6px; font-size: 13px; text-align: center; }
+}
+
+/* Clickable Cheat-Sheet Preview Cards */
+.cheat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .cheat-grid { grid-template-columns: 1fr; }
+}
+
+.cheat-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+  padding: 0;
+  width: 100%;
+  color: inherit;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.cheat-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-md);
+}
+
+.cheat-thumb {
+  position: relative;
+  height: 196px;
+  overflow: hidden;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border);
+  box-shadow: inset 0 1px 0 rgba(15, 23, 42, 0.06);
+}
+
+.cheat-thumb img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.cheat-thumb::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 76px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(17, 19, 21, 0.72));
+  pointer-events: none;
+}
+
+.cheat-zoom-pill {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.cheat-meta {
+  padding: 15px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cheat-meta strong {
+  font-family: var(--font-display);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.cheat-meta span {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.drawer-major > summary {
+  padding: 20px 22px;
+  font-size: 17px;
+}
+
+.audit-photo {
+  margin: 0 0 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  max-width: 560px;
+}
+
+.audit-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.audit-photo figcaption {
+  padding: 10px 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+/* Lightbox Modal for Cheat-Sheet Images */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(10, 12, 16, 0.86);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+.lightbox-backdrop.open {
+  display: flex;
+}
+
+.lightbox-dialog {
+  width: min(1040px, 100%);
+  max-height: 92vh;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.lightbox-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  flex-wrap: wrap;
+}
+
+.lightbox-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--text);
+}
+
+.lightbox-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lightbox-body {
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 12px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.lightbox-body img {
+  width: 100%;
+  height: auto;
+  max-width: 980px;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+body.lightbox-locked {
+  overflow: hidden;
+}
