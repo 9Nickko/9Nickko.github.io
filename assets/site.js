@@ -137,6 +137,19 @@
     if (def) applyCategoryFilter(group, def);
   });
 
+  // 5a. Accordion groups (keep only one kit expanded at a time for effortless scanning)
+  document.querySelectorAll("[data-accordion-group]").forEach(function (group) {
+    var items = group.querySelectorAll("details.kit-card");
+    items.forEach(function (det) {
+      det.addEventListener("toggle", function () {
+        if (!det.open) return;
+        items.forEach(function (other) {
+          if (other !== det && other.open) other.open = false;
+        });
+      });
+    });
+  });
+
   function applyHashTab() {
     var h = (window.location.hash || "").replace(/^#/, "").toLowerCase();
     var tabMap = { health: "tab-health", mens: "tab-mens", audit: "tab-audit", skus: "tab-skus" };
@@ -145,6 +158,12 @@
     var fullGuide = document.getElementById("full-guide");
 
     if (h === "health" || h === "mens") {
+      var targetKit = document.getElementById(h === "mens" ? "kit-mens" : "kit-base");
+      if (targetKit) {
+        targetKit.open = true;
+        setTimeout(function () { targetKit.scrollIntoView({ behavior: "smooth", block: "center" }); }, 60);
+        return;
+      }
       if (filterGroup) applyCategoryFilter(filterGroup, h);
       if (tabGroup && tabMap[h]) activateTab(tabGroup, tabMap[h]);
       var cartsSec = document.getElementById("carts");
@@ -157,7 +176,7 @@
     if (h === "audit" || h === "skus") {
       if (fullGuide) fullGuide.open = true;
       if (tabGroup && activateTab(tabGroup, tabMap[h])) {
-        var sec = document.getElementById("protocols") || tabGroup;
+        var sec = fullGuide || document.getElementById("protocols") || tabGroup;
         setTimeout(function () { sec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
       }
     }
