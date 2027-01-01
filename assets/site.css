@@ -1709,6 +1709,10 @@ body.links-page {
   gap: 8px;
 }
 
+.lh-social-grid .lh-tile:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .lh-tile {
   display: flex;
   align-items: center;

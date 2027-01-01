@@ -17,6 +17,7 @@
 - X: https://x.com/9nickko
 - Facebook: https://www.facebook.com/9nickko
 - Film Channel (IMhoDb): https://t.me/IMhoDb
+- Personal Telegram Blog (Stray Mind): https://t.me/stray_mind
 
 ## Core Value Proposition (Beyond $20 AI Chat Tabs)
 - Honest filter: For quick one-off Q&A inside a browser tab, ChatGPT Plus ($20/month) is plenty. Owned local-first operators solve what chat tabs cannot touch — real execution across your files, browser, phone, and messengers, stripping away cognitive overload.
