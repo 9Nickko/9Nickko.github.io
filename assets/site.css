@@ -570,9 +570,8 @@ h1 {
 }
 
 .proof-strip span {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+  display: inline-block;
+  line-height: 1.45;
   font-weight: 500;
 }
 
@@ -838,7 +837,7 @@ h2 {
   margin-bottom: 6px;
 }
 
-.step-pill strong {
+.step-pill > strong {
   display: block;
   font-size: 15.5px;
   margin-bottom: 4px;

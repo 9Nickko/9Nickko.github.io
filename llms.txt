@@ -18,9 +18,11 @@
 - Facebook: https://www.facebook.com/9nickko
 - Film Channel (IMhoDb): https://t.me/IMhoDb
 
-## Core Value Proposition
+## Core Value Proposition (Beyond $20 AI Chat Tabs)
+- Honest filter: For quick one-off Q&A inside a browser tab, ChatGPT Plus ($20/month) is plenty. Owned local-first operators solve what chat tabs cannot touch — real execution across your files, browser, phone, and messengers, stripping away cognitive overload.
+- Real-world capabilities: 10-layer shopping/supplier research straight to cart or ready-to-buy brief, direct device/PC control, 20,000+ local photo curation and archive-wide video editing at $0 cloud token cost, live WhatsApp/Telegram follow-up tracking 24/7, parallel multi-track execution, and proactive automation suggestions.
 - Runs locally on client Windows/Linux hardware or a private $10-$20/month VPS (zero multi-tool SaaS lock-in).
-- 100% client-owned Python source code, configs, and plain-English runbooks.
+- 100% client-owned Python source code, configs, persistent self-learning Google Drive memory, and plain-English runbooks.
 - Fault-tolerant engineering: atomic JSON checkpoints, exponential retry backoff, reboot auto-recovery, and automated quality gates.
 - 100% async delivery (text specs + 60-second screen walkthroughs, zero mandatory discovery calls).
 - Risk reversal: 50% first milestone billed only after a working Day-1 prototype on real client sample inputs.
@@ -62,8 +64,8 @@
 - **Official Links Hub (`/links/`):** https://9nickko.github.io/links/ — clean SFW directory of all public projects, social channels, media profiles, and direct contacts.
 
 ## Honest Fit Guidelines
-- Best fit: Founders, solo operators, agencies, clinics, hospitality teams, and creators losing 10-20+ hrs/week to manual ops/media or paying $300+/month for fragile cloud SaaS chains.
-- Not a fit: Simple 2-step form-to-Slack alerts (use a $20/month Zapier/Make plan instead) or teams wanting weekly status meetings instead of async written delivery.
+- Best fit: Founders, busy individuals, agencies, clinics, hospitality teams, and creators tired of cognitive overload (tabs, shopping/vendor comparisons, WhatsApp/Telegram follow-ups, large photo/video archives) or paying $300+/month for fragile cloud SaaS chains.
+- Stick with a $20 chat tab if: You only want occasional browser Q&A and enjoy doing the clicks, research, and follow-ups manually — or want weekly status meetings instead of async written delivery.
 
 ## How to Start
 Send "SYSTEM" plus 2 lines describing the manual bottleneck via Instagram DM (https://www.instagram.com/9nickko/), WhatsApp (https://wa.me/380504871331), or email (9nickko@gmail.com) to receive a 1-page written architecture and fixed quote within 24 hours. (Telegram @Nickko is also available as a secondary channel.)
