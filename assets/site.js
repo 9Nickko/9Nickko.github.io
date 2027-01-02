@@ -272,4 +272,88 @@
       }
     });
   });
+
+  // 8. Privacy-First CTA & Video Analytics (localStorage + optional meta endpoint)
+  (function initMetrics() {
+    var STORAGE_KEY = "site-metrics-v1";
+    var metaEndpoint = document.querySelector('meta[name="analytics-endpoint"]');
+    var endpoint = metaEndpoint ? (metaEndpoint.getAttribute("content") || "").trim() : "";
+    if (!/^https:\/\//i.test(endpoint)) endpoint = "";
+
+    function readStore() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            parsed.ctaClicks = parsed.ctaClicks || {};
+            parsed.videoEvents = parsed.videoEvents || {};
+            return parsed;
+          }
+        }
+      } catch (e) {}
+      return { ctaClicks: {}, videoEvents: {}, lastEventAt: null };
+    }
+
+    function writeStore(data) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (e) {}
+    }
+
+    function sendOptionalBeacon(payload) {
+      if (!endpoint) return;
+      try {
+        var body = JSON.stringify(payload);
+        if (navigator.sendBeacon) {
+          var blob = new Blob([body], { type: "application/json" });
+          navigator.sendBeacon(endpoint, blob);
+        } else if (window.fetch) {
+          window.fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: body,
+            keepalive: true
+          }).catch(function () {});
+        }
+      } catch (e) {}
+    }
+
+    function recordMetric(bucket, name, extra) {
+      if (!name) return;
+      var store = readStore();
+      store[bucket][name] = (store[bucket][name] || 0) + 1;
+      store.lastEventAt = new Date().toISOString();
+      writeStore(store);
+      sendOptionalBeacon({
+        type: bucket,
+        event: name,
+        path: window.location.pathname || "/",
+        ts: store.lastEventAt,
+        meta: extra || null
+      });
+    }
+
+    document.querySelectorAll("[data-track-cta]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        var id = el.getAttribute("data-track-cta");
+        recordMetric("ctaClicks", id, { href: el.getAttribute("href") || "" });
+      });
+    });
+
+    document.querySelectorAll("video").forEach(function (vid, idx) {
+      var id = vid.getAttribute("data-track-video") || ("video_" + (idx + 1));
+      var playedOnce = false;
+      vid.addEventListener("play", function () {
+        if (playedOnce) return;
+        playedOnce = true;
+        recordMetric("videoEvents", id + "_play", { duration: Math.round(vid.duration || 0) });
+      });
+      vid.addEventListener("ended", function () {
+        recordMetric("videoEvents", id + "_ended", { duration: Math.round(vid.duration || 0) });
+      });
+    });
+
+    window.getSiteMetrics = readStore;
+  })();
 })();

@@ -1,72 +1,60 @@
-# Nick Blacksmith (Mykola Kovalov) — Local-First AI Automation & Python Pipeline Architect
+# Nick Blacksmith — Local-First Python & AI Automation Architect
 
-> Independent systems architect building private, fault-tolerant Python automation, 24/7 Telegram operations assistants, local FFmpeg short-form video factories, and ONNX/VLM media curation pipelines. Former commercial airline pilot (13 years, 3,640+ flight hours on Boeing 757/767 and Antonov An-124/148). Based in Bali (UTC+8), working remotely worldwide.
+> Independent systems architect building turnkey, fault-tolerant Python & local-first AI automation in 3–7 days on client laptops or private VPS: Telegram/WhatsApp ops bots, web scrapers, PDF/email/sheet extraction pipelines, automated FFmpeg video factories, and ONNX/VLM media curation. Former commercial airline pilot (13 years, 3,640+ flight hours on Boeing 757/767 and Antonov An-124/148). Based in Bali (UTC+8), working remotely worldwide.
 
 ## Direct Contact & Verified Profiles
 - Website: https://9nickko.github.io/
-- Official Links Hub (SFW): https://9nickko.github.io/links/
-- Instagram DM (primary): https://www.instagram.com/9nickko/ (@9nickko)
-- WhatsApp (primary): https://wa.me/380504871331
-- Email (primary): 9nickko@gmail.com
-- Telegram (secondary): https://t.me/Nickko (@Nickko)
-- Threads: https://www.threads.com/@9nickko
+- WhatsApp (primary B2B): https://wa.me/380504871331?text=SYSTEM
+- Email (primary B2B): 9nickko@gmail.com
+- Official Links Hub: https://9nickko.github.io/links/
 - LinkedIn: https://www.linkedin.com/in/9nickko/
 - GitHub: https://github.com/9Nickko
-- YouTube (StrayMind): https://www.youtube.com/@9Nickko
+- Instagram: https://www.instagram.com/9nickko/ (@9nickko)
+- Threads: https://www.threads.com/@9nickko
+- Telegram (secondary): https://t.me/Nickko (@Nickko)
+- YouTube: https://www.youtube.com/@9Nickko
 - TikTok: https://www.tiktok.com/@9nickko
 - X: https://x.com/9nickko
 - Facebook: https://www.facebook.com/9nickko
-- Film Channel (IMhoDb): https://t.me/IMhoDb
-- Personal Telegram Blog (Stray Mind): https://t.me/stray_mind
 
-## Core Value Proposition (Beyond $20 AI Chat Tabs)
-- Honest filter: For quick one-off Q&A inside a browser tab, ChatGPT Plus ($20/month) is plenty. Owned local-first operators solve what chat tabs cannot touch — real execution across your files, browser, phone, and messengers, stripping away cognitive overload.
-- Real-world capabilities: 10-layer shopping/supplier research straight to cart or ready-to-buy brief, direct device/PC control, 20,000+ local photo curation and archive-wide video editing at $0 cloud token cost, live WhatsApp/Telegram follow-up tracking 24/7, parallel multi-track execution, and proactive automation suggestions.
-- Runs locally on client Windows/Linux hardware or a private $10-$20/month VPS (zero multi-tool SaaS lock-in).
-- 100% client-owned Python source code, configs, persistent self-learning Google Drive memory, and plain-English runbooks.
-- Fault-tolerant engineering: atomic JSON checkpoints, exponential retry backoff, reboot auto-recovery, and automated quality gates.
-- 100% async delivery (text specs + 60-second screen walkthroughs, zero mandatory discovery calls).
-- Risk reversal: 50% first milestone billed only after a working Day-1 prototype on real client sample inputs.
+## Core B2B Wedge (Python & Local-First AI Automation in 3–7 Days)
+- Single focus: Turnkey Python & local-first AI pipelines built on the client's own Windows/Linux laptop or private $10–$20/month VPS.
+- Core deliverables: Telegram & WhatsApp operations bots, web scrapers & monitors, PDF/email/spreadsheet extraction pipelines, automated FFmpeg short-form video factories, and local ONNX/VLM media curation systems.
+- Live 30s demo video: https://9nickko.github.io/assets/vault_box_demo.mp4
+- Engineering standard: atomic JSON checkpoints, exponential retry backoff, hard API spend caps, reboot auto-recovery, and automated quality gates.
+- Ownership & risk reversal: 100% client-owned Python source code, $0 required monthly SaaS rent, 100% async delivery (text specs + 60-second screen walkthroughs, zero sales calls), and Day-1 working prototype on real client sample inputs before the first 50% milestone.
 
 ## Comparison: Local-First Owned Python vs No-Code SaaS vs AI Agencies
 - 12-Month TCO:
-  - Local-First Owned Python (Mykola Kovalov): $1,500-$3,000 one-time (+ $0 on existing PC or $10-$20/mo VPS).
-  - No-Code SaaS Stack (Zapier / Make / Cloud Video): $3,600-$9,600/year ($300-$800/mo + per-task/per-render fees).
-  - Traditional AI Automation Agency: $6,000-$25,000+ (setup + mandatory retainers).
-- Ownership & Privacy: 100% owned code and private Google Drive/local storage vs rented cloud platforms routing sensitive data through 3-6 third-party vendors.
-- Heavy Media & Vision Costs: $0 cloud video rendering via local FFmpeg/Whisper; local ONNX pre-filtering reduces cloud Vision API spend by ~95%.
+  - Local-First Owned Python (Nick Blacksmith): $1,500–$3,000 one-time (+ $0 existing PC or $10–$20/mo VPS).
+  - No-Code SaaS Stack (Zapier / Make / Cloud Video): $3,600–$9,600/year ($300–$800/mo + per-task/per-render fees).
+  - Traditional AI Automation Agency: $6,000–$25,000+ (setup + mandatory retainers).
+- Ownership & Privacy: 100% owned code and private Google Drive/local storage vs rented cloud platforms routing sensitive data through 3–6 third-party vendors.
+- Heavy Media & Vision Costs: $0 cloud video rendering via local FFmpeg/Whisper; local ONNX pre-filtering cuts cloud Vision API spend by ~95%.
 
 ## Transparent Pricing (USD — Wise, PayPal, or USDT TRC20/Solana)
-1. **72h Founding Sprint — $350** (3 business days, 3 founding slots):
-   - One focused working automation (Telegram/WhatsApp bot, web scraper/monitor, or inbox/DM lead router).
-   - 50% ($175) only after working Day-1 prototype + 7 days bug-fix warranty.
-   - Founding rate includes permission for a short case study + 2-sentence review.
-2. **Personal 24/7 AI Assistant — $390** (3-5 days, 3 founding slots):
-   - Private Telegram AI operator on client PC/VPS: local Faster-Whisper voice transcription, inbox/calendar monitoring, Google Drive memory.
-   - 50% only after working Day-1 prototype + 7 days tuning.
-3. **Core B2B Pipeline — $1,500** (7-10 days):
-   - One turnkey production pipeline (Local FFmpeg Reels/Shorts Factory, 24/7 Executive Ops Hub, or ONNX/VLM Media Curation Engine).
-   - Milestone billing + 14 days post-launch calibration + 100% IP ownership.
-4. **Full AI Ops & Content Suite — $3,000** (14-21 days):
-   - Interconnected 24/7 Telegram AI Operator + Local Video/Photo Pipeline + Automated Outreach/CRM Sync + nightly health audits.
-   - Milestone billing + 30-day warranty.
-5. **Optional Care & Evolution Retainer — $500/month** (cancel anytime, zero required lock-in):
-   - Proactive API/model updates and up to 2 workflow upgrades per month.
+1. **72h Founding Sprint — $350** (3 days, 3 founding slots):
+   - 1 focused workflow: Telegram/WhatsApp ops bot, web scraper/monitor, or PDF/inbox/sheet extraction pipeline.
+   - 50% ($175) only after Day-1 working prototype + 7-day bug-fix warranty.
+   - Founding rate includes permission for a short case study + 2-line review.
+2. **Core Production Pipeline — $1,500** (Most Popular, 7–10 days):
+   - 1 complete turnkey pipeline: automated FFmpeg video factory, 24/7 operations hub, or ONNX/VLM media curation engine.
+   - Milestone billing + 14-day post-launch calibration + 100% client IP ownership.
+3. **Full AI Ops Suite — $3,000** (14–21 days):
+   - Connected 24/7 operations assistant + media/data pipelines + CRM/outreach sync + hard API caps + nightly health audits.
+   - Milestone billing + 30-day warranty + full repo & runbook.
+4. **Optional Care Plan — $500/month** (cancel anytime, zero required lock-in):
+   - Proactive API/model maintenance and up to 2 workflow upgrades per month.
 
-## Live Production Case Studies
-- **PragmatBot 24/7 (Executive AI Operator):** Dual-lane Telegram daemon on Windows with Faster-Whisper voice capture, Gmail/Calendar triage, smart catch-up scheduling, CDP browser automation, and atomic reboot recovery. Saves 10-15 hrs/week at $0 per-task SaaS fees.
-- **VideoStudio (Local AI Video Factory):** Python + FFmpeg + local Whisper large-v3-turbo pipeline turning raw podcasts/footage into 1080p 9:16 Reels, Shorts, and TikTok with word-timed ASS captions, -14 LUFS loudness mastering, and contact-sheet visual QA. $0 cloud render fees.
-- **PhotoStudio (Vision AI Archive Engine):** 4-stage hybrid pipeline deployed on 23,000+ RAW/JPEG photos using optical sharpness/EXIF filtering, deduplication, a 98.8%-accurate local ONNX orientation detector, and local Qwen-VL 1:1 inspection. Cuts cloud Vision API spend by ~95%.
-- **IMhoDB (Autonomous Publishing Pipeline):** Bilingual automated Telegram publishing engine with deterministic schema checks and live duplicate blocking. 89+ releases published at 0 min/week manual effort.
+## Live Production Systems
+- **PragmatBot 24/7 (Operations Assistant):** Dual-lane Telegram & WhatsApp daemon with local Faster-Whisper voice transcription, inbox/calendar triage, smart catch-up scheduling, browser automation, and atomic reboot recovery. Saves 10–15 hrs/week at $0 per-task SaaS fees.
+- **VideoStudio ($0 Cloud Render FFmpeg Factory):** Python + FFmpeg + local Whisper pipeline turning raw podcasts/footage into 1080p 9:16 Reels, Shorts, and TikTok clips with word-timed captions, -14 LUFS loudness mastering, and contact-sheet visual QA.
+- **PhotoStudio (23,000+ Photo ONNX/VLM Curation Engine):** Four-stage hybrid pipeline using optical sharpness/EXIF filtering, deduplication, 98.8%-accurate local ONNX orientation checks, and local Vision AI tagging — cutting cloud Vision API spend by ~95%.
 
-## Public Apps & Evidence-Based Guides
-- **Apps & Live Labs (`/apps/`):** https://9nickko.github.io/apps/ — featuring **UV Safe (UV Index & Vitamin D Tracker)** for Android (privacy policy: https://9nickko.github.io/uv-safe/privacy-policy.html), alongside IMhoDb, VideoStudio, and PhotoStudio.
-- **Supplement Protocols (`/supplements/` · RU: `/supplements/ru/`):** https://9nickko.github.io/supplements/ (Russian edition: https://9nickko.github.io/supplements/ru/) — personal evidence-based stack (14 health + 4 men's vitality tools) filtered through multi-agent PubMed audits and manual iHerb label checks (code `DOD2698`).
-- **Official Links Hub (`/links/`):** https://9nickko.github.io/links/ — clean SFW directory of all public projects, social channels, media profiles, and direct contacts.
-
-## Honest Fit Guidelines
-- Best fit: Founders, busy individuals, agencies, clinics, hospitality teams, and creators tired of cognitive overload (tabs, shopping/vendor comparisons, WhatsApp/Telegram follow-ups, large photo/video archives) or paying $300+/month for fragile cloud SaaS chains.
-- Stick with a $20 chat tab if: You only want occasional browser Q&A and enjoy doing the clicks, research, and follow-ups manually — or want weekly status meetings instead of async written delivery.
+## Other Public Pages & Projects (Separate Subpages)
+- **Apps & Labs (`/apps/`):** https://9nickko.github.io/apps/ — featuring **UV Safe (UV Index & Vitamin D Tracker)** for Android (privacy policy: https://9nickko.github.io/uv-safe/privacy-policy.html), plus IMhoDB, VideoStudio, and PhotoStudio.
+- **Supplement Protocols (`/supplements/` · RU: `/supplements/ru/`):** https://9nickko.github.io/supplements/ — personal evidence-based supplement protocols and iHerb carts (code `DOD2698`).
+- **Official Links Hub (`/links/`):** https://9nickko.github.io/links/ — directory of public profiles and direct contacts.
 
 ## How to Start
-Send "SYSTEM" plus 2 lines describing the manual bottleneck via Instagram DM (https://www.instagram.com/9nickko/), WhatsApp (https://wa.me/380504871331), or email (9nickko@gmail.com) to receive a 1-page written architecture and fixed quote within 24 hours. (Telegram @Nickko is also available as a secondary channel.)
+Send "SYSTEM" plus 2 lines describing your manual bottleneck via WhatsApp (https://wa.me/380504871331?text=SYSTEM) or email (9nickko@gmail.com) to receive a 1-page written architecture and fixed quote within 24 hours. Zero sales calls.
